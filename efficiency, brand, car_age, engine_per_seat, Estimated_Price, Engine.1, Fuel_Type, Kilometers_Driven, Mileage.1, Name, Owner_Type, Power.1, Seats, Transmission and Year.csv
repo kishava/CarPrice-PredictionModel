@@ -1,0 +1,769 @@
+﻿efficiency,brand,car_age,engine_per_seat,Estimated_Price,Engine.1,Fuel_Type,Kilometers_Driven,Mileage.1,Name,Owner_Type,Power.1,Seats,Transmission,Year
+,Audi,10,393.6,,1968,Diesel,52300,20,Audi A3 35 TDI Premium Plus,First,,5,Automatic,2015
+,Audi,10,393.6,,1968,Diesel,75000,15,Audi Q3 35 TDI Quattro Premium Plus,First,,5,Automatic,2015
+,Audi,11,393.6,,1968,Diesel,84004,20,Audi A3 35 TDI Attraction,First,,5,Automatic,2014
+,Audi,12,393.6,,1968,Diesel,55000,16,Audi A4 2.0 TDI Multitronic,Second,,5,Automatic,2013
+,Audi,15,593.4,,2967,Diesel,78265,12,Audi Q5 2008-2012 3.0 TDI Quattro,First,,5,Automatic,2010
+,Audi,16,396.8,,1984,Petrol,49000,9,Audi Q5 2008-2012 2.0 TFSI Quattro,Second,,5,Automatic,2009
+,Bentley,17,1199.6,,5998,Petrol,31200,10,Bentley Flying Spur W12,Second,,5,Automatic,2008
+,BMW,10,399,,1995,Diesel,39524,19,BMW 3 Series GT 320d Luxury Line,First,,5,Automatic,2015
+,BMW,10,399,,1995,Diesel,40000,19,BMW 3 Series GT 320d Sport Line,First,,5,Automatic,2015
+,BMW,10,399,,1995,Diesel,74485,16,BMW X3 xDrive20d,First,,5,Automatic,2015
+,BMW,10,598.6,,2993,Diesel,16000,14,BMW 5 Series 2013-2017 530d M Sport,First,,5,Automatic,2015
+,BMW,10,598.6,,2993,Diesel,31000,15,BMW X5 xDrive 30d Design Pure Experience 5 Seater,Second,,5,Automatic,2015
+,BMW,11,399,,1995,Diesel,41309,18,BMW 3 Series 320d Luxury Line,First,,5,Automatic,2014
+,BMW,11,399,,1995,Diesel,70000,18,BMW 5 Series 2013-2017 520d Luxury Line,First,,5,Automatic,2014
+,BMW,11,399,,1995,Diesel,75000,18,BMW 3 Series 320d Prestige,First,,5,Automatic,2014
+,BMW,11,399,,1995,Diesel,78984,16,BMW X3 xDrive20d Advantage Edition,First,,5,Automatic,2014
+,BMW,11,399,,1995,Diesel,80000,13,BMW 3 Series 320d,First,,5,Automatic,2014
+,BMW,11,748.25,,2993,Diesel,33128,17,BMW 6 Series Gran Coupe,First,,4,Automatic,2014
+,BMW,11,748.25,,2993,Diesel,58598,11,BMW X6 xDrive30d,First,,4,Automatic,2014
+,BMW,12,399,,1995,Diesel,30788,17,BMW X1 sDrive20d,First,,5,Automatic,2013
+,BMW,12,595.8,,2979,Petrol,86107,8,BMW 7 Series 740i Sedan,First,,5,Automatic,2013
+,BMW,12,598.6,,2993,Diesel,60000,16,BMW 7 Series 730Ld,First,,5,Automatic,2013
+,BMW,13,399,,1995,Diesel,66889,22,BMW 5 Series 520d Luxury Line,First,,5,Automatic,2012
+,BMW,13,598.6,,2993,Diesel,61665,16,BMW 5 Series 525d Sedan,First,,5,Automatic,2012
+,BMW,14,399.6,,1998,Petrol,30342,15,BMW 5 Series 530i Sport Line,First,,5,Automatic,2011
+,BMW,16,,,,Diesel,150000,18,BMW 5 Series 520d Sedan,Second,,5,Automatic,2009
+,BMW,16,1098.75,,4395,Petrol,64000,7,BMW 6 Series 650i Coupe,First,,4,Automatic,2009
+,BMW,16,399,,1995,Diesel,49000,18,BMW 5 Series 2003-2012 520d,First,,5,Automatic,2009
+,BMW,16,499.4,,2497,Petrol,92000,11,BMW X3 2.5si,First,,5,Automatic,2009
+,BMW,16,598.6,,2993,Diesel,51000,14,BMW 7 Series 2007-2012 730Ld,First,,5,Automatic,2009
+,BMW,17,499,,2495,Diesel,69000,16,BMW 5 Series 2007-2010 525d Sedan,Third,,5,Automatic,2008
+,BMW,7,399,,1995,Diesel,25038,21,BMW 3 Series Luxury Line,First,,5,Automatic,2018
+,BMW,8,399,,1995,Diesel,17273,20,BMW X1 xDrive 20d xLine,First,,5,Automatic,2017
+,BMW,9,399,,1995,Diesel,40000,22,BMW 3 Series 320d Sport,First,,5,Automatic,2016
+,Chevrolet,15,199,,995,Petrol,6512,16,Chevrolet Spark 1.0 PS,First,,5,Manual,2010
+,Chevrolet,15,319.6,,1598,Petrol,30000,14,Chevrolet Aveo 1.6 LT,First,,5,Manual,2010
+,Chevrolet,18,199,,995,Petrol,40000,18,Chevrolet Spark 1.0 LT,First,,5,Manual,2007
+,Chevrolet,18,199,,995,Petrol,113000,18,Chevrolet Spark 1.0 LS,First,,5,Manual,2007
+,Chevrolet,20,249.9,,2499,Diesel,150000,14,Chevrolet Tavera LS B3 10 Seats BSIII,Second,,10,Manual,2005
+,Datsun,10,171.1428571,,1198,Petrol,21000,19,Datsun GO Plus T Petrol,First,,7,Manual,2015
+,Datsun,10,239.6,,1198,Petrol,18000,19,Datsun GO T Petrol,First,,5,Manual,2015
+,Fiat,11,249.6,,1248,Diesel,61000,19,Fiat Linea Classic 1.3 Multijet,First,,5,Manual,2014
+,Fiat,14,234.4,,1172,Petrol,11791,16,Fiat Grande Punto 1.2 Emotion,First,,5,Manual,2011
+,Fiat,15,,,,Petrol,65000,14,Fiat Punto 1.4 Emotion,Third,,5,Manual,2010
+,Fiat,8,342,,1368,Petrol,19476,19,Fiat Abarth 595 Competizione,First,,4,Automatic,2017
+,Ford,11,279.8,,1399,Diesel,56000,17,Ford Fiesta 1.4 SXi TDCi ABS,Second,,5,Manual,2014
+,Ford,11,299.8,,1499,Petrol,44000,15,Ford Ecosport 1.5 Ti VCT MT Trend,First,,5,Manual,2014
+,Ford,12,279.8,,1399,Diesel,65000,19,Ford Classic 1.4 Duratorq CLXI,Second,,5,Manual,2013
+,Ford,12,299.8,,1499,Petrol,39000,16,Ford EcoSport 1.5 Ti VCT AT Titanium,First,,5,Automatic,2013
+,Ford,13,279.8,,1399,Diesel,80000,20,Ford Figo Diesel LXI,First,,5,Manual,2012
+,Ford,13,279.8,,1399,Diesel,85000,20,Ford Figo Diesel EXI,Second,,5,Manual,2012
+,Ford,14,279.8,,1399,Diesel,73000,17,Ford Fiesta Classic 1.4 Duratorq CLXI,Second,,5,Manual,2011
+,Ford,14,279.8,,1399,Diesel,75731,20,Ford Figo Diesel ZXI,First,,5,Manual,2011
+,Ford,15,239.2,,1196,Petrol,44287,15,Ford Figo Petrol ZXI,First,,5,Manual,2010
+,Ford,15,279.8,,1399,Diesel,65000,20,Ford Figo Diesel Titanium,First,,5,Manual,2010
+,Ford,16,277.6,,1388,Petrol,44702,16,Ford Fiesta 1.4 Duratec EXI,First,,5,Manual,2009
+,Ford,16,279.8,,1399,Diesel,134000,17,Ford Fiesta 1.4 SXi TDCi,First,,5,Manual,2009
+,Ford,16,279.8,,1399,Diesel,140000,13,Ford Ikon 1.4 TDCi DuraTorq,First,,5,Manual,2009
+,Ford,17,279.8,,1399,Diesel,135000,17,Ford Fiesta 1.4 SXI Duratorq,First,,5,Manual,2008
+,Ford,19,277.6,,1388,Petrol,49000,16,Ford Fiesta 1.4 Duratec EXI Limited Edition,Second,,5,Manual,2006
+,Ford,20,259.8,,1299,Petrol,47000,13,Ford Ikon 1.3 Flair,Second,,5,Manual,2005
+,Ford,20,279.8,,1399,Petrol,87500,13,Ford Ikon 1.4 ZXi,Second,,5,Manual,2005
+,Ford,6,314,,2198,Diesel,7000,12,Ford Endeavour 2.2 Titanium AT 4X2,First,,7,Automatic,2019
+,Hindustan,29,399,,1995,Diesel,65000,14,Hindustan Motors Contessa 2.0 DSL,Second,,5,Manual,1996
+,Honda,14,299.4,,1497,Petrol,50036,17,Honda City 1.5 V MT,First,,5,Manual,2011
+,Honda,14,299.4,,1497,Petrol,66000,17,Honda City 1.5 S MT,Second,,5,Manual,2011
+,Honda,14,359.8,,1799,Petrol,40000,15,Honda Civic 2010-2013 1.8 S MT Inspire,Second,,5,Manual,2011
+,Honda,14,470.8,,2354,Petrol,89219,10,Honda Accord 2.4 Elegance M/T,First,,5,Manual,2011
+,Honda,15,299.4,,1497,Petrol,52000,16,Honda City 1.5 V AT,First,,5,Automatic,2010
+,Honda,15,299.4,,1497,Petrol,58997,16,Honda City 1.5 S AT,First,,5,Automatic,2010
+,Honda,15,470.8,,2354,Petrol,90000,10,Honda CR-V 2.4 AT,Third,,5,Automatic,2010
+,Honda,15,470.8,,2354,Petrol,106565,10,Honda Accord 2.4 Elegance A/T,First,,5,Automatic,2010
+,Honda,16,299.4,,1497,Petrol,66000,17,Honda City 1.5 E MT,First,,5,Manual,2009
+,Honda,16,299.4,,1497,Petrol,76677,16,Honda City ZX VTEC Plus,Third,,5,Manual,2009
+,Honda,16,359.8,,1799,Petrol,106000,13,Honda Civic 2006-2010 1.8 V MT,First,,5,Manual,2009
+,Honda,17,299.4,,1497,Petrol,81000,17,Honda City ZX GXi,First,,5,Manual,2008
+,Honda,17,299.4,,1497,Petrol,100000,17,Honda City ZX EXi,Second,,5,Manual,2008
+,Honda,17,359.8,,1799,Petrol,110000,13,Honda Civic 2006-2010 1.8 MT Sport,Second,,5,Manual,2008
+,Honda,18,359.8,,1799,Petrol,109000,13,Honda Civic 2006-2010 1.8 (E) MT,Second,,5,Manual,2007
+,Honda,18,470.8,,2354,Petrol,74000,11,Honda Accord 2001-2003 2.3 VTI L MT,First,,5,Manual,2007
+,Honda,18,470.8,,2354,Petrol,93000,11,Honda Accord VTi-L AT,Second,,5,Automatic,2007
+,Honda,20,470.8,,2354,Petrol,100000,11,Honda Accord VTi-L (AT),First,,5,Automatic,2005
+,Honda,20,470.8,,2354,Petrol,135000,10,Honda CR-V 2.4 4WD AT,Third,,5,Automatic,2005
+,Honda,9,400,,2000,Diesel,121590,18,Honda CR-V Diesel,First,,5,Manual,2016
+,Hyundai,10,239.4,,1197,Petrol,25160,18,Hyundai Grand i10 Sportz,Second,,5,Manual,2015
+,Hyundai,10,239.4,,1197,Petrol,32100,18,Hyundai Grand i10 AT Asta,First,,5,Automatic,2015
+,Hyundai,11,224,,1120,Diesel,62269,24,Hyundai Grand i10 CRDi Sportz,First,,5,Manual,2014
+,Hyundai,11,239.4,,1197,Petrol,59098,17,Hyundai i20 1.2 Sportz Option,Second,,5,Manual,2014
+,Hyundai,11,298.6,,1493,Diesel,77914,16,Hyundai Verna Transform SX VGT CRDi BS III,First,,5,Manual,2014
+,Hyundai,12,217.2,,1086,Petrol,63831,0,Hyundai Santro Xing GL,First,,5,Manual,2013
+,Hyundai,12,224,,1120,Diesel,41585,24,Hyundai Grand i10 CRDi Magna,First,,5,Manual,2013
+,Hyundai,12,239.4,,1197,Petrol,55653,17,Hyundai i20 1.2 Era,First,,5,Manual,2013
+,Hyundai,12,239.4,,1197,Petrol,67000,18,Hyundai i20 2015-2017 1.2 Magna,First,,5,Manual,2013
+,Hyundai,13,,,,Petrol,58000,15,Hyundai i20 new Sportz AT 1.4,Second,,5,Automatic,2012
+,Hyundai,13,162.8,,814,Petrol,42285,22,Hyundai EON Magna,First,,5,Manual,2012
+,Hyundai,13,239.4,,1197,Petrol,18000,17,Hyundai i20 1.2 Asta,First,,5,Manual,2012
+,Hyundai,13,279.2,,1396,Diesel,98472,23,Hyundai i20 1.4 CRDi Asta,First,,5,Manual,2012
+,Hyundai,14,199.8,,999,Petrol,43189,0,Hyundai Santro GLS I - Euro II,First,,5,Manual,2011
+,Hyundai,14,239.4,,1197,Petrol,21762,19,Hyundai i10 Magna AT,Second,,5,Automatic,2011
+,Hyundai,14,239.4,,1197,Petrol,75000,18,Hyundai i20 1.2 Magna,First,,5,Manual,2011
+,Hyundai,14,239.4,,1197,Petrol,133000,17,Hyundai i20 1.2 Sportz,Second,,5,Manual,2011
+,Hyundai,14,279.2,,1396,Diesel,68000,21,Hyundai i20 1.4 CRDi Magna,First,,5,Manual,2011
+,Hyundai,14,279.2,,1396,Diesel,76000,23,Hyundai i20 1.4 CRDi Sportz,First,,5,Manual,2011
+,Hyundai,14,279.2,,1396,Diesel,104500,23,Hyundai i20 2015-2017 1.4 CRDi Sportz,Second,,5,Manual,2011
+,Hyundai,14,298.6,,1493,Diesel,68000,18,Hyundai Verna CRDi SX ABS,First,,5,Manual,2011
+,Hyundai,15,279.2,,1396,Petrol,50000,15,Hyundai i20 1.4 Asta (AT),Second,,5,Automatic,2010
+,Hyundai,16,268.2,,1341,Petrol,52008,15,Hyundai Getz GLE,First,,5,Manual,2009
+,Hyundai,16,279.2,,1396,Petrol,75000,15,Hyundai i20 1.4 Asta AT (O) with Sunroof,First,,5,Automatic,2009
+,Hyundai,16,298.6,,1493,Diesel,137711,16,Hyundai Verna CRDi SX,First,,5,Manual,2009
+,Hyundai,16,299,,1495,Petrol,60000,13,Hyundai Accent GLX,Second,,5,Manual,2009
+,Hyundai,16,299,,1495,Petrol,77200,13,Hyundai Accent GLE 1,Second,,5,Manual,2009
+,Hyundai,17,299,,1495,Petrol,103000,13,Hyundai Accent GLE,Second,,5,Manual,2008
+,Hyundai,17,398.2,,1991,Diesel,72002,13,Hyundai Sonata Embera 2.0L CRDi MT,Second,,5,Manual,2008
+,Hyundai,18,217.2,,1086,Petrol,47000,0,Hyundai Santro Xing XL,Second,,5,Manual,2007
+,Hyundai,18,217.2,,1086,Petrol,64168,17,Hyundai Santro Xing XG AT eRLX Euro III,First,,5,Automatic,2007
+,Hyundai,18,298.6,,1493,Diesel,76000,18,Hyundai Verna CRDi ABS,First,,5,Manual,2007
+,Hyundai,19,359,,1795,Petrol,88000,13,Hyundai Elantra GT,First,,5,Manual,2006
+,Hyundai,19,471.8,,2359,Petrol,154000,13,Hyundai Sonata Embera 2.4L MT,Third,,5,Manual,2006
+,Hyundai,20,268.2,,1341,Petrol,35000,15,Hyundai Getz GVS,First,,5,Manual,2005
+,Hyundai,20,298.6,,1493,Diesel,109000,13,Hyundai Accent CRDi,Second,,5,Manual,2005
+,Hyundai,23,199.8,,999,Petrol,120000,0,Hyundai Santro LS zipDrive Euro I,Fourth & Above,,5,Manual,2002
+,Hyundai,23,217.2,,1086,Petrol,80000,0,Hyundai Santro LS zipPlus,First,,5,Manual,2002
+,Hyundai,8,224,,1120,Diesel,133000,24,Hyundai Xcent 1.1 CRDi S Celebration Edition,First,,5,Manual,2017
+,Hyundai,8,239.4,,1197,Petrol,35223,18,Hyundai Grand i10 Asta,First,,5,Manual,2017
+,Hyundai,9,224,,1120,Diesel,100000,24,Hyundai Xcent 1.1 CRDi S,First,,5,Manual,2016
+,Hyundai,9,239.4,,1197,Petrol,21000,18,Hyundai Grand i10 Magna,First,,5,Manual,2016
+,Hyundai,9,239.4,,1197,Petrol,34782,16,Hyundai Xcent 1.2 Kappa AT SX Option,First,,5,Automatic,2016
+,Hyundai,9,239.4,,1197,Petrol,40587,18,Hyundai Grand i10 Asta Option,First,,5,Manual,2016
+,Hyundai,9,239.4,,1197,Petrol,100000,19,Hyundai Xcent 1.2 Kappa SX Option,First,,5,Manual,2016
+,Isuzu,8,499.8,,2499,Diesel,290000,12,ISUZU D-MAX V-Cross 4X4,First,,5,Manual,2017
+,Isuzu,9,428.4285714,,2999,Diesel,45000,12,Isuzu MU 7 4x2 HIPACK,First,,7,Manual,2016
+,Jaguar,7,399.8,,1999,Diesel,24001,13,Jaguar XE 2.0L Diesel Prestige,First,,5,Automatic,2018
+,Jeep,6,391.2,,1956,Diesel,5752,16,Jeep Compass 2.0 Limited Option 4X4,First,,5,Manual,2019
+,Jeep,7,273.6,,1368,Petrol,6000,16,Jeep Compass 1.4 Sport,First,,5,Manual,2018
+,Jeep,8,391.2,,1956,Diesel,10000,17,Jeep Compass 2.0 Longitude,First,,5,Manual,2017
+,Jeep,8,391.2,,1956,Diesel,13000,17,Jeep Compass 2.0 Sport,First,,5,Manual,2017
+,Land,14,435.8,,2179,Diesel,87000,0,Land Rover Freelander 2 TD4 SE,First,,5,Automatic,2011
+,Mahindra,10,272.375,,2179,Diesel,65000,15,Mahindra Scorpio S10 8 Seater,First,,8,Manual,2015
+,Mahindra,10,311.2857143,,2179,Diesel,48000,15,Mahindra Scorpio S6 Plus 7 Seater,First,,7,Manual,2015
+,Mahindra,10,311.2857143,,2179,Diesel,54684,15,Mahindra XUV500 W6 2WD,First,,7,Manual,2015
+,Mahindra,10,311.2857143,,2179,Diesel,66000,16,Mahindra XUV500 W10 2WD,First,,7,Manual,2015
+,Mahindra,11,311.2857143,,2179,Diesel,50000,15,Mahindra XUV500 W8 4WD,First,,7,Manual,2014
+,Mahindra,12,213.2857143,,1493,Diesel,72000,17,Mahindra Quanto C2,First,,7,Manual,2013
+,Mahindra,12,272.375,,2179,Diesel,28000,13,Mahindra Xylo E9,First,,8,Manual,2013
+,Mahindra,12,312.25,,2498,Diesel,60000,14,Mahindra Xylo E8,First,,8,Manual,2013
+,Mahindra,12,312.25,,2498,Diesel,61000,14,Mahindra Xylo D4 BSIV,First,,8,Manual,2013
+,Mahindra,13,292.2,,1461,Diesel,20000,21,Mahindra Verito 1.5 D4 BSIV,First,,5,Manual,2012
+,Mahindra,13,356.8571429,,2498,Diesel,74000,16,Mahindra Thar 4X4,First,,7,Manual,2012
+,Mahindra,13,360.4285714,,2523,Diesel,72246,13,Mahindra Bolero VLX CRDe,First,,7,Manual,2012
+,Mahindra,14,272.375,,2179,Diesel,72573,12,Mahindra Scorpio VLX 2WD BSIII,First,,8,Manual,2011
+,Mahindra,15,272.375,,2179,Diesel,72727,15,Mahindra Scorpio VLX Special Edition BS-IV,Second,,8,Manual,2010
+,Mahindra,16,312.25,,2498,Diesel,145278,11,Mahindra Xylo E8 ABS BS IV,Second,,8,Manual,2009
+,Mahindra,16,356.8571429,,2498,Diesel,67700,14,Mahindra Xylo E4,First,,7,Manual,2009
+,Mahindra,17,272.375,,2179,Diesel,88000,12,Mahindra Scorpio VLS 2.2 mHawk,First,,8,Manual,2008
+,Mahindra,17,272.375,,2179,Diesel,130000,12,Mahindra Scorpio VLX 2WD Airbag BSIII,Second,,8,Manual,2008
+,Mahindra,18,292.2,,1461,Diesel,160000,19,Mahindra Renault Logan 1.5 DLE Diesel,Second,,5,Manual,2007
+,Mahindra,18,311.2857143,,2179,Diesel,51000,10,Mahindra Scorpio SLX 2.6 Turbo 8 Str,First,,7,Manual,2007
+,Mahindra,7,213.2857143,,1493,Diesel,19764,16,Mahindra Bolero Power Plus ZLX,First,,7,Manual,2018
+,Mahindra,7,213.2857143,,1493,Diesel,28466,18,Mahindra TUV 300 2015-2019 T8,First,,7,Manual,2018
+,Mahindra,7,239.6,,1198,Petrol,5600,18,Mahindra KUV 100 G80 K4 Plus 5Str,First,,5,Manual,2018
+,Mahindra,8,199.6666667,,1198,Petrol,7000,18,Mahindra KUV 100 mFALCON G80 K6 Plus,First,,6,Manual,2017
+,Mahindra,8,213.2857143,,1493,Diesel,31861,18,Mahindra TUV 300 2015-2019 T8 AMT,First,,7,Automatic,2017
+,Mahindra,8,239.6,,1198,Diesel,17700,25,Mahindra KUV 100 D75 K8 5Str,First,,5,Manual,2017
+,Mahindra,8,311.2857143,,2179,Diesel,25000,16,Mahindra XUV500 AT W10 FWD,First,,7,Automatic,2017
+,Mahindra,9,,,,Diesel,27000,0,Mahindra TUV 300 P4,First,,5,Manual,2016
+,Mahindra,9,199.6666667,,1198,Diesel,18000,25,Mahindra KUV 100 mFALCON D75 K2,First,,6,Manual,2016
+,Mahindra,9,239.6,,1198,Diesel,45000,25,Mahindra KUV 100 mFALCON D75 K6 5str AW,First,,5,Manual,2016
+,Mahindra,9,239.6,,1198,Petrol,30000,18,Mahindra KUV 100 mFALCON G80 K4 5str,First,,5,Manual,2016
+,Mahindra,9,311.2857143,,2179,Diesel,85609,16,Mahindra XUV500 W8 2WD,Second,,7,Manual,2016
+,Mahindra,9,311.2857143,,2179,Diesel,95942,15,Mahindra Scorpio S4 7 Seater,First,,7,Manual,2016
+,Mahindra,9,385.1428571,,2696,Diesel,40000,11,Mahindra Ssangyong Rexton RX7,First,,7,Automatic,2016
+,Mahindra,9,416.3333333,,2498,Diesel,11000,16,Mahindra Thar CRDe,First,,6,Manual,2016
+,Mahindra,9,416.3333333,,2498,Diesel,20000,16,Mahindra Thar CRDe AC,First,,6,Manual,2016
+,Maruti,10,,,,Petrol,36009,16,Maruti Swift 1.3 VXi,First,,5,Manual,2015
+,Maruti,10,158.6,,793,Diesel,17000,27,Maruti Celerio ZDi,Second,,5,Manual,2015
+,Maruti,10,249.6,,1248,Diesel,71588,27,Maruti Baleno Zeta 1.3,First,,5,Manual,2015
+,Maruti,10,249.6,,1248,Diesel,107000,23,Maruti Swift Dzire Tour LDI,First,,5,Manual,2015
+,Maruti,12,249.6,,1248,Diesel,71501,22,Maruti Swift LDI,First,,5,Manual,2013
+,Maruti,12,249.6,,1248,Diesel,76000,25,Maruti Swift VDI BSIV,First,,5,Manual,2013
+,Maruti,12,249.6,,1248,Diesel,99000,28,Maruti Swift VDI,First,,5,Manual,2013
+,Maruti,12,249.6,,1248,Diesel,110896,23,Maruti Swift Dzire VDI,First,,5,Manual,2013
+,Maruti,13,239.2,,1196,Petrol,62300,15,Maruti Eeco 5 Seater AC,Second,,5,Manual,2012
+,Maruti,14,199.6,,998,Petrol,37492,22,Maruti Wagon R VXI AMT,First,,5,Automatic,2011
+,Maruti,17,212.2,,1061,Petrol,61000,18,Maruti Wagon R VXI Minor,First,,5,Manual,2008
+,Maruti,17,249.6,,1248,Diesel,87628,17,Maruti Swift Vdi BSIII,First,,5,Manual,2008
+,Maruti,17,249.6,,1248,Diesel,150000,17,Maruti Swift VDi BSIII W/ ABS,Second,,5,Manual,2008
+,Maruti,19,259.6,,1298,Petrol,76560,15,Maruti Esteem Vxi - BSIII,Third,,5,Manual,2006
+,Maruti,21,199,,796,Petrol,82000,16,Maruti 800 AC,Second,,4,Manual,2004
+,Maruti,21,318,,1590,Petrol,43000,15,Maruti Baleno Vxi - BSIII,Second,,5,Manual,2004
+,Maruti,25,199,,796,Petrol,75000,16,Maruti 800 DX,First,,4,Manual,2000
+,Maruti,7,199.6,,998,Petrol,7000,23,Maruti Celerio X VXI Option,First,,5,Manual,2018
+,Maruti,7,249.6,,1248,Diesel,29110,26,Maruti Swift Dzire AMT ZDI,First,,5,Automatic,2018
+,Maruti,7,249.6,,1248,Diesel,32000,27,Maruti Baleno Alpha 1.3,First,,5,Manual,2018
+,Maruti,8,199.6,,998,Petrol,34500,20,Maruti Wagon R AMT VXI,First,,5,Automatic,2017
+,Maruti,8,239.2,,1196,CNG,15500,15,Maruti Eeco 5 STR With AC Plus HTR CNG,First,,5,Manual,2017
+,Maruti,8,249.6,,1248,Diesel,32287,26,Maruti Swift Dzire VDI Optional,First,,5,Manual,2017
+,Maruti,8,249.6,,1248,Diesel,51000,25,Maruti Swift VDI Optional,First,,5,Manual,2017
+,Maruti,8,249.6,,1248,Diesel,75724,26,Maruti Swift Dzire ZDI,First,,5,Manual,2017
+,Maruti,9,159.2,,796,Petrol,63617,14,Maruti Omni 5 Seater BSIV,First,,5,Manual,2016
+,Maruti,9,199.6,,998,Petrol,26000,22,Maruti Wagon R VXI AMT Opt,First,,5,Automatic,2016
+,Maruti,9,208.8571429,,1462,Petrol,23582,19,Maruti Ertiga VXI Petrol,Second,,7,Manual,2016
+,Maruti,9,249.6,,1248,Diesel,69564,17,Maruti Swift VDI BSIV W ABS,First,,5,Manual,2016
+,Mercedes-Benz,10,398.2,,1991,Petrol,23742,15,Mercedes-Benz CLA 45 AMG,First,,5,Automatic,2015
+,Mercedes-Benz,10,428.6,,2143,Diesel,21000,20,Mercedes-Benz A Class A200 CDI Sport,First,,5,Automatic,2015
+,Mercedes-Benz,10,597.4,,2987,Diesel,33000,11,Mercedes-Benz E-Class 2009-2013 E350 CDI Avantgarde,First,,5,Automatic,2015
+,Mercedes-Benz,11,429.6,,2148,Diesel,72443,10,Mercedes-Benz E-Class 2009-2013 E 220 CDI Avantgarde,First,,5,Automatic,2014
+,Mercedes-Benz,12,428.6,,2143,Diesel,35000,13,Mercedes-Benz E-Class E250 CDI Launch Edition,First,,5,Automatic,2013
+,Mercedes-Benz,12,428.6,,2143,Diesel,50142,14,Mercedes-Benz New C-Class 220 CDI AT,First,,5,Automatic,2013
+,Mercedes-Benz,12,428.6,,2143,Diesel,73000,14,Mercedes-Benz E-Class 2009-2013 E250 CDI Avantgarde,First,,5,Automatic,2013
+,Mercedes-Benz,13,359.2,,1796,Petrol,65000,11,Mercedes-Benz New C-Class C 200 CGI Elegance,First,,5,Automatic,2012
+,Mercedes-Benz,13,597.4,,2987,Diesel,37000,0,Mercedes-Benz M-Class ML 350 4Matic,First,,5,Automatic,2012
+,Mercedes-Benz,14,359.2,,1796,Petrol,55000,12,Mercedes-Benz E-Class 2009-2013 E200 CGI Blue Efficiency,Second,,5,Automatic,2011
+,Mercedes-Benz,14,398.2,,1991,Petrol,87248,14,Mercedes-Benz New C-Class C 200 CGI,Second,,5,Automatic,2011
+,Mercedes-Benz,14,429.6,,2148,Diesel,57900,15,Mercedes-Benz New C-Class C 220 CDI CLASSIC,First,,5,Manual,2011
+,Mercedes-Benz,14,597.4,,2987,Diesel,82000,13,Mercedes-Benz S Class 2005 2013 S 350 CDI,First,,5,Automatic,2011
+,Mercedes-Benz,15,428.6,,2143,Diesel,58000,14,Mercedes-Benz E-Class 2009-2013 E250 CDI Blue Efficiency,First,,5,Automatic,2010
+,Mercedes-Benz,15,428.6,,2143,Diesel,65505,14,Mercedes-Benz New C-Class C 250 CDI Elegance,First,,5,Automatic,2010
+,Mercedes-Benz,18,597.4,,2987,Petrol,99000,13,Mercedes-Benz S Class 2005 2013 320 L,First,,5,Manual,2007
+,Mercedes-Benz,20,359.2,,1796,Petrol,65000,11,Mercedes-Benz New C-Class 200 K AT,Second,,5,Automatic,2005
+,Mercedes-Benz,22,499.4,,2497,Petrol,66800,11,Mercedes-Benz E-Class E240 V6 AT,Second,,5,Automatic,2003
+,Mercedes-Benz,6,428.6,,2143,Diesel,29566,17,Mercedes-Benz GLA Class 220 d 4MATIC,First,,5,Automatic,2019
+,Mercedes-Benz,7,428.6,,2143,Diesel,34464,19,Mercedes-Benz New C-Class C 220 CDI Avantgarde,First,,5,Automatic,2018
+,Mercedes-Benz,8,428.6,,2143,Diesel,32090,13,Mercedes-Benz E-Class 2015-2017 E250 CDI Avantgarde,First,,5,Automatic,2017
+,Mercedes-Benz,8,428.6,,2143,Diesel,34848,17,Mercedes-Benz GLC 220d 4MATIC Sport,First,,5,Automatic,2017
+,Mercedes-Benz,8,428.6,,2143,Diesel,41372,17,Mercedes-Benz CLA 200 D Sport Edition,First,,5,Automatic,2017
+,Mercedes-Benz,9,426.7142857,,2987,Diesel,26900,12,Mercedes-Benz GL-Class 2007 2012 350 CDI Luxury,First,,7,Automatic,2016
+,Mercedes-Benz,9,428.6,,2143,Diesel,40000,15,Mercedes-Benz E-Class 2015-2017 E250 Edition E,First,,5,Automatic,2016
+,Mercedes-Benz,9,428.6,,2143,Diesel,49398,17,Mercedes-Benz GLA Class 200 CDI SPORT,First,,5,Automatic,2016
+,Mini,12,399.6,,1998,Diesel,50000,23,Mini Cooper Countryman D,First,,5,Automatic,2013
+,Mini,8,399.6,,1998,Petrol,2890,13,Mini Clubman Cooper S,First,,5,Manual,2017
+,Mini,9,399.5,,1598,Petrol,14000,13,Mini Cooper S,First,,4,Automatic,2016
+,Nissan,15,239.6,,1198,Petrol,65000,18,Nissan Micra XL,First,,5,Manual,2010
+,Nissan,15,239.6,,1198,Petrol,70000,18,Nissan Micra XV,First,,5,Manual,2010
+,Nissan,16,469.8,,2349,Petrol,67038,9,Nissan Teana 230jM,First,,5,Automatic,2009
+,OpelCorsa,20,277.8,,1389,Petrol,50000,14,OpelCorsa 1.4Gsi,Second,,5,Manual,2005
+,Porsche,11,593.4,,2967,Diesel,43000,15,Porsche Cayenne Diesel,Second,,5,Automatic,2014
+,Renault,7,199.8,,999,Petrol,19964,22,Renault KWID Climber 1.0 AMT,First,,5,Automatic,2018
+,Skoda,12,379.2,,1896,Diesel,45000,17,Skoda Laura L and K MT,First,,5,Manual,2013
+,Skoda,15,379.2,,1896,Diesel,64132,17,Skoda Laura 1.9 TDI AT Ambiente,Second,,5,Automatic,2010
+,Skoda,16,,,,Petrol,72000,17,Skoda Laura 1.8 TSI Ambition,Second,,5,Manual,2009
+,Skoda,18,379.2,,1896,Diesel,124298,17,Skoda Laura 1.9 TDI MT Elegance,Second,,5,Manual,2007
+,Skoda,20,379.2,,1896,Diesel,117000,18,Skoda Octavia Classic 1.9 TDI MT,First,,5,Manual,2005
+,Skoda,7,393.6,,1968,Diesel,34000,21,Skoda Octavia 2.0 TDI MT Style,First,,5,Manual,2018
+,Tata,10,194.8,,1948,Diesel,196000,12,Tata Sumo EX 10/7 Str BSII,Second,,10,Manual,2015
+,Tata,10,279.2,,1396,Diesel,106000,25,Tata Indica V2 eLX,First,,5,Manual,2015
+,Tata,12,249.6,,1248,Diesel,170000,22,Tata Indica Vista Quadrajet LS,First,,5,Manual,2013
+,Tata,12,281,,1405,Diesel,132000,19,Tata Indica Vista TDI LS,Second,,5,Manual,2013
+,Tata,13,156,,624,Petrol,25183,26,Tata Nano Lx,First,,4,Manual,2012
+,Tata,13,249.6,,1248,Diesel,70000,22,Tata Indica Vista Quadrajet LX,First,,5,Manual,2012
+,Tata,14,279.2,,1396,Diesel,150000,19,Tata Indigo CS LX (TDI) BS III,Second,,5,Manual,2011
+,Tata,15,234.4,,1172,Petrol,29300,15,Tata Indica Vista Terra 1.2 Safire BS IV,First,,5,Manual,2010
+,Tata,15,249.6,,1248,Diesel,67000,18,Tata Indica Vista Terra Quadrajet 1.3L BS IV,First,,5,Manual,2010
+,Tata,15,273.6,,1368,Petrol,16000,15,Tata Manza Aqua Safire,First,,5,Manual,2010
+,Tata,15,281,,1405,Diesel,93600,17,Tata Indica Vista Aqua TDI BSIII,Third,,5,Manual,2010
+,Tata,16,234.4,,1172,Petrol,45000,15,Tata Indica Vista Aqua 1.2 Safire,First,,5,Manual,2009
+,Tata,16,249.6,,1248,Diesel,134000,18,Tata Indica Vista Aura 1.3 Quadrajet,First,,5,Manual,2009
+,Tata,19,281,,1405,Diesel,140000,13,Tata Indica DLS,Second,,5,Manual,2006
+,Tata,7,239.8,,1199,Petrol,1520,23,Tata Tiago 1.2 Revotron XT Option,First,,5,Manual,2018
+,Tata,8,239.8,,1199,Petrol,7000,20,Tata Tigor 1.2 Revotron XT,First,,5,Manual,2017
+,Tata,8,239.8,,1199,Petrol,14000,23,Tata Tiago AMT 1.2 Revotron XTA,First,,5,Automatic,2017
+,Tata,8,239.8,,1199,Petrol,18000,20,Tata Tigor 1.2 Revotron XZ Option,First,,5,Manual,2017
+,Tata,8,239.8,,1199,Petrol,30631,23,Tata Tiago 1.2 Revotron XT,First,,5,Manual,2017
+,Tata,8,249.6,,1248,Diesel,22000,22,Tata Zest Quadrajet 1.3 75PS XE,First,,5,Manual,2017
+,Tata,9,209.4,,1047,Diesel,41413,27,Tata Tiago 1.05 Revotorq XT Option,First,,5,Manual,2016
+,Tata,9,239.8,,1199,Petrol,30010,23,Tata Tiago 1.2 Revotron XZ WO Alloy,First,,5,Manual,2016
+,Tata,9,239.8,,1199,Petrol,57200,23,Tata Tiago 1.2 Revotron XZ,First,,5,Manual,2016
+,Tata,9,279.2,,1396,Diesel,62715,23,Tata Indigo eCS LX BSIV,First,,5,Manual,2016
+,Tata,9,279.2,,1396,Diesel,98000,17,Tata Indica V2 DiCOR DLG BS-III,First,,5,Manual,2016
+,Toyota,10,356.2857143,,2494,Diesel,134000,12,Toyota Innova 2.5 VX (Diesel) 7 Seater BS IV,First,,7,Manual,2015
+,Toyota,11,426,,2982,Diesel,49500,11,Toyota Fortuner 3.0 Diesel,First,,7,Manual,2014
+,Toyota,12,249.75,,1998,Petrol,56000,12,Toyota Innova 2.0 V,First,,8,Manual,2013
+,Toyota,12,311.75,,2494,Diesel,79999,12,Toyota Innova 2.5 GX (Diesel) 8 Seater,First,,8,Manual,2013
+,Toyota,13,,,,Diesel,56600,23,Toyota Etios Liva Diesel TRD Sportivo,First,,5,Manual,2012
+,Toyota,13,,,,Petrol,59311,18,Toyota Etios Liva V,First,,7,Manual,2012
+,Toyota,13,239.4,,1197,Petrol,77800,18,Toyota Etios Liva G,First,,5,Manual,2012
+,Toyota,13,272.8,,1364,Diesel,90000,23,Toyota Etios GD,First,,5,Manual,2012
+,Toyota,13,272.8,,1364,Diesel,139000,23,Toyota Etios Liva GD,First,,5,Manual,2012
+,Toyota,13,311.75,,2494,Diesel,107281,12,Toyota Innova 2.5 V Diesel 8-seater,First,,8,Manual,2012
+,Toyota,13,311.75,,2494,Diesel,147000,12,Toyota Innova 2.5 VX (Diesel) 8 Seater,First,,8,Manual,2012
+,Toyota,13,426,,2982,Diesel,52000,12,Toyota Fortuner 4x4 MT TRD Sportivo,First,,7,Manual,2012
+,Toyota,13,426,,2982,Diesel,55500,11,Toyota Fortuner 4x2 4 Speed AT,First,,7,Automatic,2012
+,Toyota,14,311.75,,2494,Diesel,53138,12,Toyota Innova 2.5 GX 8 STR,Third,,8,Manual,2011
+,Toyota,14,356.2857143,,2494,Diesel,82831,12,Toyota Innova 2.5 G4 Diesel 7-seater,Second,,7,Manual,2011
+,Toyota,15,311.75,,2494,Diesel,81000,12,Toyota Innova 2.5 G (Diesel) 7 Seater BS IV,First,,8,Manual,2010
+,Toyota,16,356.2857143,,2494,Diesel,140000,12,Toyota Innova 2.5 V Diesel 7-seater,Second,,7,Manual,2009
+,Toyota,17,311.75,,2494,Diesel,194500,12,Toyota Innova 2.5 G4 Diesel 8-seater,First,,8,Manual,2008
+,Toyota,18,358.8,,1794,Petrol,90000,13,Toyota Corolla H5,Third,,5,Manual,2007
+,Toyota,18,358.8,,1794,Petrol,158000,13,Toyota Corolla Executive (HE),Second,,5,Manual,2007
+,Toyota,19,358.8,,1794,Petrol,164000,13,Toyota Corolla H2,Second,,5,Manual,2006
+,Toyota,23,244.6,,2446,Diesel,119613,13,Toyota Qualis FS B3,Second,,10,Manual,2002
+,Toyota,9,311.75,,2494,Diesel,24104,12,Toyota Innova 2.5 GX (Diesel) 8 Seater BS IV,First,,8,Manual,2016
+,Volkswagen,10,239.6,,1198,Petrol,29215,16,Volkswagen Polo 1.2 MPI Comfortline,First,,5,Manual,2015
+,Volkswagen,10,239.6,,1198,Petrol,73026,16,Volkswagen Polo 1.2 MPI Highline,First,,5,Manual,2015
+,Volkswagen,12,239.8,,1199,Diesel,80020,22,Volkswagen CrossPolo 1.2 TDI,Second,,5,Manual,2013
+,Volkswagen,12,379.2,,1896,Diesel,46000,15,Volkswagen Jetta 2007-2011 2.0 TDI Comfortline,First,,5,Manual,2013
+,Volkswagen,14,359.6,,1798,Petrol,58865,14,Volkswagen Passat 1.8 TSI MT,First,,5,Manual,2011
+,Volkswagen,15,319,,1595,Petrol,92000,14,Volkswagen Jetta 2007-2011 1.6 Trendline,Second,,5,Manual,2010
+,Volkswagen,17,379.2,,1896,Diesel,131000,15,Volkswagen Jetta 2007-2011 2.0 TDI Trendline,First,,5,Manual,2008
+,Volkswagen,8,239.6,,1198,Petrol,25087,16,Volkswagen Polo ALLSTAR 1.2 MPI,First,,5,Manual,2017
+,Volvo,10,396.8,,1984,Diesel,60000,23,Volvo V40 Cross Country D3,First,,5,Automatic,2015
+,Volvo,12,396.8,,1984,Diesel,64000,14,Volvo XC60 D4 SUMMUM,First,,5,Automatic,2013
+,Volvo,14,480,,2400,Diesel,70000,13,Volvo S60 D5 Kinetic,First,,5,Automatic,2011
+,Volvo,14,480,,2400,Diesel,87000,13,Volvo S80 D5,Second,,5,Automatic,2011
+,Volvo,9,342.8571429,,2400,Diesel,70000,11,Volvo XC90 2007-2015 D5 AWD,First,,7,Manual,2016
+,Volvo,9,396.8,,1984,Diesel,90904,9,Volvo S60 D4 KINETIC,First,,5,Automatic,2016
+0.02457392,Mahindra,10,360.4285714,117073.36363636363,2523,Diesel,72253,15,Mahindra Bolero ZLX,First,62,7,Manual,2015
+0.02457392,Mahindra,12,360.4285714,27176.230769230766,2523,Diesel,160000,15,Mahindra Bolero SLX,Second,62,7,Manual,2013
+0.02457392,Mahindra,13,360.4285714,38879.57142857143,2523,Diesel,75000,15,Mahindra Bolero SLE BSIII,First,62,7,Manual,2012
+0.034163701,Tata,8,281,176908.33333333334,1405,Diesel,50000,17,Tata Indica V2 DLS BSIII,First,48,5,Manual,2017
+0.037364403,Mahindra,10,355.5714286,79577.54545454546,2489,Diesel,96012,14,Mahindra Xylo D4,First,93,7,Manual,2015
+0.037742504,Mitsubishi,13,472.5,13619.857142857145,2835,Diesel,121000,10,Mitsubishi Pajero 2.8 SFX,First,107,6,Manual,2012
+0.040096231,Toyota,10,356.2857143,-85422.09090909091,2494,Diesel,205000,12,Toyota Innova 2.5 G (Diesel) 7 Seater,First,100,7,Manual,2015
+0.040096231,Toyota,10,356.2857143,-3128.0909090909117,2494,Diesel,59299,12,Toyota Innova 2.5 ZX Diesel 7 Seater,First,100,7,Manual,2015
+0.040096231,Toyota,11,311.75,-89827.66666666666,2494,Diesel,113565,12,Toyota Innova 2.5 LE 2014 Diesel 8 Seater,First,100,8,Manual,2014
+0.040096231,Toyota,11,356.2857143,-28689.666666666664,2494,Diesel,77901,12,Toyota Innova 2.5 GX (Diesel) 7 Seater,First,100,7,Manual,2014
+0.040096231,Toyota,12,356.2857143,-60762.69230769231,2494,Diesel,58000,12,Toyota Innova 2.5 VX (Diesel) 7 Seater,First,100,7,Manual,2013
+0.040096231,Toyota,18,311.75,70774.15789473684,2494,Diesel,194000,12,Toyota Innova 2.5 G (Diesel) 8 Seater,First,100,8,Manual,2007
+0.042713568,Maruti,12,159.2,91993.38461538462,796,Petrol,153000,16,Maruti Omni MPI CARGO BSIV,First,34,5,Manual,2013
+0.042713568,Maruti,20,99.5,7042.047619047618,796,Petrol,81245,16,Maruti Omni E 8 Str STD,Fourth & Above,34,8,Manual,2005
+0.04312115,Nissan,14,292.2,603,1461,Diesel,67000,23,Nissan Micra Diesel XV,Second,63,5,Manual,2011
+0.04312115,Renault,10,292.2,-41533.72727272727,1461,Diesel,70419,23,Renault Pulse RxL,First,63,5,Manual,2015
+0.04312115,Renault,11,292.2,78722,1461,Diesel,31513,23,Renault Pulse RxZ,First,63,5,Manual,2014
+0.043805613,Mahindra,12,292.2,-35836.92307692308,1461,Diesel,26000,20,Mahindra Verito Vibe 1.5 dCi D6,First,64,5,Manual,2013
+0.049120235,Toyota,11,272.8,144358.3333333333,1364,Diesel,70000,23,Toyota Etios Cross 1.4L VD,Second,67,5,Manual,2014
+0.049120235,Toyota,9,272.8,-44073,1364,Diesel,29108,23,Toyota Etios Liva VD,First,67,5,Manual,2016
+0.049120235,Toyota,9,272.8,110137,1364,Diesel,104350,23,Toyota Etios Liva 1.4 VXD,First,67,5,Manual,2016
+0.049426934,Tata,12,279.2,144010.6923076923,1396,Diesel,155550,25,Tata Indigo eCS eLX BS IV,First,69,5,Manual,2013
+0.049426934,Tata,9,279.2,25680,1396,Diesel,100000,25,Tata Indigo CS eVX,First,69,5,Manual,2016
+0.049836982,Mercedes-Benz,12,429.4,-22628.230769230766,2147,Diesel,43000,15,Mercedes-Benz B Class 2012-2015 B200 Sport CDI,First,107,5,Automatic,2013
+0.049930005,Mercedes-Benz,12,428.6,52238.769230769234,2143,Diesel,47000,20,Mercedes-Benz A Class A180 CDI,First,107,5,Automatic,2013
+0.049930005,Mercedes-Benz,9,428.6,64021,2143,Diesel,27508,20,Mercedes-Benz A Class Edition 1,First,107,5,Automatic,2016
+0.051811717,Ford,14,421.8571429,-81114,2953,Diesel,100077,11,Ford Endeavour 3.0L AT 4x2,Second,153,7,Automatic,2011
+0.051811717,Ford,15,421.8571429,96406.5,2953,Diesel,105001,11,Ford Endeavour 3.0L 4X4 AT,First,153,7,Automatic,2010
+0.053722903,Maruti,16,212.2,115192.94117647059,1061,LPG,87829,17,Maruti Wagon R LXI DUO BSIII,First,57,5,Manual,2009
+0.054153281,Mahindra,11,272.375,17966.333333333336,2179,Diesel,101000,14,Mahindra Xylo H9,First,118,8,Manual,2014
+0.055926544,Nissan,8,239.6,26072.444444444445,1198,Petrol,45105,19,Nissan Micra Active XV,First,67,5,Manual,2017
+0.056253139,Hyundai,19,398.2,157202,1991,Diesel,183513,14,Hyundai Elantra CRDi,Second,112,5,Manual,2006
+0.056338028,Toyota,10,426,13450.727272727272,2982,Diesel,59000,12,Toyota Fortuner 4x2 AT TRD Sportivo,First,168,7,Automatic,2015
+0.056338028,Toyota,11,426,-68478,2982,Diesel,150000,12,Toyota Fortuner 4x2 AT,First,168,7,Automatic,2014
+0.056338028,Toyota,14,426,33553,2982,Diesel,141844,12,Toyota Fortuner 4x4 MT,First,168,7,Manual,2011
+0.056810404,Nissan,12,292.2,-11478.384615384617,1461,Diesel,54000,20,Nissan Terrano XE 85 PS,First,83,5,Manual,2013
+0.056810404,Renault,10,292.2,81601.45454545454,1461,Diesel,44535,20,Renault Duster 85PS Diesel RxL Optional,First,83,5,Manual,2015
+0.056810404,Renault,11,292.2,147916.6666666667,1461,Diesel,28215,19,Renault Duster 85PS Diesel RxL,First,83,5,Manual,2014
+0.056810404,Renault,7,292.2,105664,1461,Diesel,1001,19,Renault Duster 85PS Diesel RxZ,First,83,5,Manual,2018
+0.057008719,Toyota,11,426,25270.666666666664,2982,Diesel,130000,11,Toyota Land Cruiser Prado VX L,First,170,7,Automatic,2014
+0.057090239,Hyundai,13,217.2,73243.57142857142,1086,Petrol,102000,17,Hyundai Santro Xing GL Plus,First,62,5,Manual,2012
+0.057090239,Hyundai,14,217.2,88630.33333333333,1086,CNG,43985,11,Hyundai Santro Xing GLS CNG,First,62,5,Manual,2011
+0.057090239,Hyundai,16,217.2,28255.058823529413,1086,Petrol,62261,17,Hyundai Santro Xing GLS,First,62,5,Manual,2009
+0.057494867,Nissan,10,292.2,24140.363636363632,1461,Diesel,41000,22,Nissan Sunny Diesel XV,First,84,5,Manual,2015
+0.057494867,Nissan,12,292.2,-9845.461538461539,1461,Diesel,40001,21,Nissan Sunny 2011-2014 Diesel XV,First,84,5,Manual,2013
+0.057494867,Nissan,13,292.2,129834,1461,Diesel,45000,21,Nissan Sunny 2011-2014 Diesel XL,First,84,5,Manual,2012
+0.057788945,Maruti,13,159.2,4587.714285714286,796,Petrol,64631,19,Maruti Alto LXi,First,46,5,Manual,2012
+0.057788945,Maruti,14,159.2,-74458.33333333334,796,Petrol,63528,19,Maruti Alto LXi BSIII,First,46,5,Manual,2011
+0.057788945,Maruti,14,159.2,-8025.333333333336,796,Petrol,66287,19,Maruti Alto XCITE,First,46,5,Manual,2011
+0.057788945,Maruti,17,159.2,-83247.44444444444,796,Petrol,86033,19,Maruti Alto LX BSIII,First,46,5,Manual,2008
+0.057788945,Maruti,18,159.2,155492.05263157893,796,Petrol,45000,19,Maruti Alto LXi BSII,First,46,5,Manual,2007
+0.057788945,Maruti,19,159.2,111996,796,Petrol,93500,19,Maruti Alto LX,Second,46,5,Manual,2006
+0.058116232,Maruti,11,249.5,106589.33333333333,998,CNG,40929,32,Maruti Alto K10 LXI CNG,First,58,4,Manual,2014
+0.058116232,Maruti,8,249.5,61630.444444444445,998,CNG,33000,32,Maruti Alto K10 LXI CNG Optional,First,58,4,Manual,2017
+0.05849359,Chevrolet,10,178.2857143,-14332.636363636368,1248,Diesel,93442,18,Chevrolet Enjoy TCDi LS 7 Seater,First,73,7,Manual,2015
+0.05849359,Chevrolet,12,178.2857143,-27650.615384615383,1248,Diesel,65137,18,Chevrolet Enjoy 1.3 TCDi LTZ 7,Second,73,7,Manual,2013
+0.05849359,Maruti,10,249.6,136851.36363636365,1248,Diesel,51000,19,Maruti Swift Dzire Vdi BSIV,First,73,5,Manual,2015
+0.05849359,Maruti,11,249.6,24257.33333333333,1248,Diesel,64917,28,Maruti Dzire ZDI,First,73,5,Manual,2014
+0.05849359,Maruti,11,249.6,143137.3333333333,1248,Diesel,48000,19,Maruti Swift Dzire Ldi BSIV,First,73,5,Manual,2014
+0.05849359,Maruti,13,249.6,137150.2857142857,1248,Diesel,75500,21,Maruti Ritz VDi ABS,Second,73,5,Manual,2012
+0.05849359,Maruti,15,249.6,-94475.5,1248,Diesel,111166,19,Maruti Swift Dzire VDI,First,73,5,Manual,2010
+0.05849359,Maruti,16,249.6,48625.117647058825,1248,Diesel,82242,21,Maruti Ritz VDi,First,73,5,Manual,2009
+0.05849359,Maruti,8,249.6,93195.11111111111,1248,Diesel,14300,28,Maruti Dzire AMT VDI,First,73,5,Automatic,2017
+0.05849359,Maruti,9,249.6,174995,1248,Diesel,200000,23,Maruti Ritz LDi,First,73,5,Manual,2016
+0.058528428,Ford,11,239.2,-39185.66666666667,1196,Petrol,33750,15,Ford Figo Petrol Titanium,First,70,5,Manual,2014
+0.058744993,Volkswagen,10,299.6,151280,1498,Diesel,62766,20,Volkswagen Polo 1.5 TDI Highline,First,88,5,Manual,2015
+0.058744993,Volkswagen,10,299.6,166227,1498,Diesel,60000,20,Volkswagen Polo 1.5 TDI Comfortline,First,88,5,Manual,2015
+0.058823529,Toyota,13,299.2,133214.7142857143,1496,Petrol,59503,16,Toyota Etios V,First,88,5,Manual,2012
+0.058823529,Toyota,14,299.2,-41794.33333333333,1496,Petrol,69470,17,Toyota Etios G,Second,88,5,Manual,2011
+0.059045226,Maruti,12,159.2,-25553.615384615383,796,CNG,14311,30,Maruti Alto 800 CNG LXI,First,47,5,Manual,2013
+0.059045226,Maruti,12,159.2,-18951.615384615383,796,Petrol,54493,24,Maruti Alto 800 2016-2019 LXI,Second,47,5,Manual,2013
+0.059045226,Maruti,6,159.2,121402.28571428571,796,Petrol,1000,24,Maruti Alto LXi,First,47,5,Manual,2019
+0.059045226,Maruti,8,159.2,-105546.77777777778,796,Petrol,5000,22,Maruti Alto 800 LXI,First,47,5,Manual,2017
+0.059294872,Tata,10,156,67567.63636363637,624,Petrol,20047,23,Tata Nano XT,First,37,4,Manual,2015
+0.059294872,Tata,12,156,81136.15384615384,624,Petrol,35000,25,Tata Nano Cx BSIV,First,37,4,Manual,2013
+0.059294872,Tata,8,156,-76791.88888888889,624,Petrol,31176,21,Tata Nano XTA,First,37,4,Automatic,2017
+0.05941255,Ford,10,299.6,55609.90909090909,1498,Diesel,69062,22,Ford Ecosport 1.5 DV5 MT Titanium Optional,First,89,5,Manual,2015
+0.05941255,Ford,11,299.6,184290.6666666667,1498,Diesel,62000,22,Ford Ecosport 1.5 DV5 MT Titanium,First,89,5,Manual,2014
+0.05941255,Ford,12,299.6,24391.153846153844,1498,Diesel,70000,22,Ford Ecosport 1.5 DV5 MT Trend,First,89,5,Manual,2013
+0.05941255,Ford,9,299.6,-6479,1498,Diesel,38503,22,Ford Ecosport 1.5 DV5 MT Ambiente,First,89,5,Manual,2016
+0.06088407,Volkswagen,12,239.8,-58001.61538461538,1199,Diesel,51000,22,Volkswagen Polo Diesel Highline 1.2L,First,73,5,Manual,2013
+0.06088407,Volkswagen,12,239.8,-41040.61538461538,1199,Diesel,93568,22,Volkswagen Polo Diesel Comfortline 1.2L,First,73,5,Manual,2013
+0.06088407,Volkswagen,14,239.8,-115114.33333333333,1199,Diesel,81000,22,Volkswagen Polo Diesel Trendline 1.2L,Second,73,5,Manual,2011
+0.060897436,Chevrolet,12,249.6,23019.153846153844,1248,Diesel,70000,22,Chevrolet Sail Hatchback LS ABS,First,76,5,Manual,2013
+0.060897436,Chevrolet,14,187.2,-73535,936,Diesel,63000,25,Chevrolet Beat Diesel LS,First,57,5,Manual,2011
+0.060934891,Volkswagen,12,239.6,501.38461538461706,1198,Petrol,51000,16,Volkswagen Polo Petrol Comfortline 1.2L,First,73,5,Manual,2013
+0.060934891,Volkswagen,7,239.6,108975,1198,Petrol,22987,16,Volkswagen Polo Petrol Highline 1.2L,First,73,5,Manual,2018
+0.061429168,Toyota,7,299.125,-39976,2393,Diesel,21302,13,Toyota Innova Crysta 2.4 G MT 8S,First,147,8,Manual,2018
+0.061429168,Toyota,8,299.125,200519.33333333334,2393,Diesel,103189,13,Toyota Innova Crysta 2.4 VX MT 8S,First,147,8,Manual,2017
+0.061429168,Toyota,8,341.8571429,-89871.66666666666,2393,Diesel,34000,13,Toyota Innova Crysta Touring Sport 2.4 MT,First,147,7,Manual,2017
+0.061429168,Toyota,8,341.8571429,-4248.666666666664,2393,Diesel,65896,13,Toyota Innova Crysta 2.4 ZX MT,First,147,7,Manual,2017
+0.061551433,Hyundai,10,237.2,-27488.636363636368,1186,Diesel,39000,25,Hyundai Xcent 1.2 CRDi SX,First,73,5,Manual,2015
+0.061551433,Hyundai,6,237.2,25727.571428571428,1186,Diesel,56371,24,Hyundai Grand i10 1.2 CRDi Sportz,First,73,5,Manual,2019
+0.061551433,Hyundai,7,237.2,-11948,1186,Diesel,27000,24,Hyundai Grand i10 1.2 CRDi Magna,First,73,5,Manual,2018
+0.061778001,Chevrolet,14,398.2,115082,1991,Diesel,130000,16,Chevrolet Optra Magnum 2.0 LT,First,123,5,Manual,2011
+0.062030075,Ford,12,319.2,-82668.61538461538,1596,Petrol,23000,15,Ford Fiesta Classic 1.6 Duratec LXI,First,99,5,Manual,2013
+0.062030075,Ford,14,319.2,-101313,1596,Petrol,49000,15,Ford Fiesta Classic 1.6 SXI Duratec,First,99,5,Manual,2011
+0.062068966,Toyota,7,344.375,94643,2755,Diesel,23000,11,Toyota Innova Crysta 2.8 GX AT 8S,First,171,8,Automatic,2018
+0.062068966,Toyota,8,393.5714286,-382,2755,Diesel,27270,11,Toyota Innova Crysta 2.8 ZX AT,First,171,7,Automatic,2017
+0.062068966,Toyota,9,393.5714286,183543,2755,Diesel,10000,11,Toyota Innova Crysta 2.8 GX AT,First,171,7,Automatic,2016
+0.062207358,Hyundai,15,299,137616.5,1495,LPG,40000,13,Hyundai Accent Executive LPG,Second,93,5,Manual,2010
+0.062604341,Nissan,7,239.6,-4166,1198,Petrol,6700,19,Nissan Micra XL CVT,First,75,5,Automatic,2018
+0.062604341,Nissan,8,239.6,86703.33333333334,1198,Petrol,47052,19,Nissan Micra XV CVT,First,75,5,Automatic,2017
+0.062615101,Hyundai,14,217.2,90425.33333333333,1086,Petrol,30000,19,Hyundai i10 Magna 1.1L,First,68,5,Manual,2011
+0.062615101,Hyundai,15,217.2,-40729,1086,Petrol,71000,19,Hyundai i10 Era 1.1 iTech SE,Second,68,5,Manual,2010
+0.062615101,Hyundai,15,217.2,-33657,1086,Petrol,77000,19,Hyundai i10 Sportz 1.1L,First,68,5,Manual,2010
+0.062615101,Hyundai,16,217.2,27161,1086,Petrol,48725,19,Hyundai i10 Era,First,68,5,Manual,2009
+0.062615101,Hyundai,17,217.2,163189.77777777778,1086,Petrol,71467,19,Hyundai i10 Era 1.1,First,68,5,Manual,2008
+0.063037249,Hyundai,10,279.2,-81336,1396,Diesel,36113,22,Hyundai i20 Magna 1.4 CRDi,First,88,5,Manual,2015
+0.063037249,Hyundai,10,279.2,-59578,1396,Diesel,62083,21,Hyundai i20 Active SX Diesel,First,88,5,Manual,2015
+0.063037249,Hyundai,10,279.2,56162,1396,Diesel,68178,21,Hyundai Creta 1.4 CRDi S Plus,First,88,5,Manual,2015
+0.063037249,Hyundai,11,279.2,-90846.66666666667,1396,Diesel,86000,24,Hyundai Verna 1.4 CRDi,First,88,5,Manual,2014
+0.063037249,Hyundai,13,279.2,4407.71428571429,1396,Diesel,134487,21,Hyundai i20 2015-2017 Magna Optional 1.4 CRDi,First,88,5,Manual,2012
+0.063037249,Hyundai,13,279.2,52796.71428571429,1396,Diesel,50000,23,Hyundai Verna 1.4 CX,First,88,5,Manual,2012
+0.063037249,Hyundai,8,279.2,-96927.22222222222,1396,Diesel,14301,21,Hyundai i20 Active 1.4 SX,First,88,5,Manual,2017
+0.063037249,Hyundai,9,279.2,95290,1396,Diesel,30134,22,Hyundai i20 Asta 1.4 CRDi,First,88,5,Manual,2016
+0.063037249,Hyundai,9,279.2,114524,1396,Diesel,53416,22,Hyundai i20 1.4 Sportz,First,88,5,Manual,2016
+0.063037249,Hyundai,9,279.2,173001,1396,Diesel,120000,22,Hyundai i20 Asta Option 1.4 CRDi,First,88,5,Manual,2016
+0.063157895,Toyota,13,393.5714286,76054.57142857142,2755,Diesel,126000,14,Toyota Fortuner 2.8 2WD MT,First,174,7,Manual,2012
+0.063331804,Tata,11,311.2857143,6255,2179,Diesel,51000,11,Tata New Safari DICOR 2.2 EX 4x2,First,138,7,Manual,2014
+0.063331804,Tata,11,435.8,-40608,2179,Diesel,10000,13,Tata Xenon XT EX 4X2,First,138,5,Manual,2014
+0.063782991,Toyota,14,272.8,-17138,1364,Diesel,45000,21,Toyota Corolla Altis Diesel D4DG,First,87,5,Manual,2011
+0.063782991,Toyota,9,272.8,82301,1364,Diesel,31700,21,Toyota Corolla Altis D-4D G,First,87,5,Manual,2016
+0.063829787,Nissan,11,319.6,-62871,1598,Petrol,45000,13,Nissan Terrano XL,First,102,5,Manual,2014
+0.06394453,Maruti,19,162.25,75349,1298,Petrol,98245,11,Maruti Versa DX2,Third,83,8,Manual,2006
+0.064327485,Fiat,14,273.6,-105931.33333333333,1368,Petrol,59800,14,Fiat Grande Punto 1.4 Emotion,Second,88,5,Manual,2011
+0.064327485,Fiat,15,273.6,8612,1368,Petrol,46000,14,Fiat Linea Dynamic,First,88,5,Manual,2010
+0.064327485,Fiat,9,273.6,-102458,1368,Petrol,35000,14,Fiat Avventura FIRE Dynamic,Second,88,5,Manual,2016
+0.064327485,Tata,15,273.6,-21635,1368,Petrol,142299,13,Tata Manza Club Class Safire90 LX,First,88,5,Manual,2010
+0.064347826,Chevrolet,18,230,150088.73684210525,1150,Petrol,88107,15,Chevrolet Aveo U-VA 1.2 LS,Second,74,5,Manual,2007
+0.06441526,Hyundai,15,319.8,77402.5,1599,Petrol,47000,16,Hyundai Verna Transform VTVT with Audio,First,103,5,Manual,2010
+0.064455569,Skoda,10,319.6,-51629.36363636363,1598,Diesel,55409,20,Skoda Rapid Ultima 1.6 TDI Ambition Plus,First,103,5,Manual,2015
+0.064455569,Skoda,13,319.6,23740.142857142855,1598,Diesel,96987,20,Skoda Rapid 1.6 TDI Ambition,First,103,5,Manual,2012
+0.064455569,Skoda,6,319.6,-58406.71428571429,1598,Petrol,14148,14,Skoda Rapid 1.6 MPI AT Style Plus,First,103,5,Automatic,2019
+0.064455569,Skoda,7,319.6,152276,1598,Petrol,4000,15,Skoda Rapid 1.6 MPI Ambition,First,103,5,Manual,2018
+0.064455569,Skoda,8,319.6,15335.444444444445,1598,Petrol,13500,14,Skoda Rapid 1.6 MPI AT Style,First,103,5,Automatic,2017
+0.064455569,Volkswagen,11,319.6,155380.33333333334,1598,Diesel,68000,15,Volkswagen Polo GT TDI,First,103,5,Manual,2014
+0.064455569,Volkswagen,12,319.6,-40363.92307692308,1598,Petrol,104000,15,Volkswagen Vento Petrol Highline,First,103,5,Manual,2013
+0.064455569,Volkswagen,12,319.6,119070.07692307692,1598,Petrol,67000,15,Volkswagen Vento Petrol Comfortline,First,103,5,Manual,2013
+0.064455569,Volkswagen,12,319.6,146121.07692307694,1598,Diesel,79003,20,Volkswagen Vento Diesel Trendline,First,103,5,Manual,2013
+0.064455569,Volkswagen,13,319.6,-7858.857142857145,1598,Diesel,53000,20,Volkswagen Vento Diesel Comfortline,First,103,5,Manual,2012
+0.064455569,Volkswagen,14,319.6,47707.66666666667,1598,Petrol,34948,16,Volkswagen Vento 1.6 Trendline,First,103,5,Manual,2011
+0.064455569,Volkswagen,14,319.6,96955.66666666667,1598,Petrol,67500,14,Volkswagen Vento Petrol Highline AT,Second,103,5,Automatic,2011
+0.064455569,Volkswagen,14,319.6,110085.66666666667,1598,Diesel,157301,20,Volkswagen Vento Diesel Highline,Second,103,5,Manual,2011
+0.064753004,Nissan,13,299.6,-101107.42857142858,1498,Petrol,105000,16,Nissan Sunny 2011-2014 XL,First,97,5,Manual,2012
+0.064943253,Maruti,14,317.2,-47662.33333333333,1586,Petrol,44547,16,Maruti SX4 Vxi BSIV,First,103,5,Manual,2011
+0.064943253,Maruti,16,317.2,-109286.17647058824,1586,Petrol,77000,12,Maruti SX4 ZXI AT,First,103,5,Automatic,2009
+0.065162907,Hyundai,11,239.4,158086,1197,Petrol,68138,20,Hyundai i10 Sportz,First,78,5,Manual,2014
+0.065162907,Hyundai,14,239.4,133367,1197,Petrol,45086,20,Hyundai i10 Magna 1.2,First,78,5,Manual,2011
+0.065162907,Hyundai,15,239.4,-109107,1197,Petrol,41000,20,Hyundai i10 Magna,First,78,5,Manual,2010
+0.065162907,Hyundai,17,239.4,127307.33333333333,1197,Petrol,84500,20,Hyundai i10 Sportz 1.2,First,78,5,Manual,2008
+0.065162907,Toyota,10,239.4,8131.909090909088,1197,Petrol,46950,17,Toyota Etios Cross 1.2L G,First,78,5,Manual,2015
+0.065420561,Ford,10,299.6,160501.0909090909,1498,Diesel,67630,23,Ford EcoSport 1.5 Diesel Titanium,First,98,5,Manual,2015
+0.065420561,Ford,7,299.6,110819,1498,Diesel,3013,24,Ford Freestyle Titanium Plus Diesel,First,98,5,Manual,2018
+0.065420561,Ford,8,299.6,-110942.11111111111,1498,Diesel,25571,22,Ford EcoSport 1.5 TDCi Titanium,First,98,5,Manual,2017
+0.065420561,Honda,10,214,34674.09090909091,1498,Diesel,30000,24,Honda Mobilio V i DTEC,First,98,7,Manual,2015
+0.065420561,Honda,10,214,135334.0909090909,1498,Diesel,58217,24,Honda Mobilio RS Option i DTEC,First,98,7,Manual,2015
+0.065420561,Honda,10,214,179193.0909090909,1498,Diesel,64141,24,Honda Mobilio S i DTEC,First,98,7,Manual,2015
+0.065420561,Honda,10,299.6,-100457.90909090909,1498,Diesel,52000,27,Honda Jazz 1.5 V i DTEC,First,98,5,Manual,2015
+0.065420561,Honda,10,299.6,-42493.90909090909,1498,Diesel,33500,27,Honda Jazz 1.5 S i DTEC,First,98,5,Manual,2015
+0.065420561,Honda,10,299.6,-18351.90909090909,1498,Diesel,69150,25,Honda Amaze SX i-DTEC,First,98,5,Manual,2015
+0.065420561,Honda,11,299.6,-58027.33333333333,1498,Diesel,63000,25,Honda City i-DTEC SV,First,98,5,Manual,2014
+0.065420561,Honda,11,299.6,-27983.33333333333,1498,Diesel,60000,25,Honda Amaze S i-Dtech,First,98,5,Manual,2014
+0.065420561,Honda,11,299.6,99365.66666666667,1498,Diesel,66346,26,Honda City i DTEC SV,First,98,5,Manual,2014
+0.065420561,Honda,12,299.6,62434.46153846154,1498,Diesel,81304,25,Honda Amaze VX i-DTEC,First,98,5,Manual,2013
+0.065420561,Honda,6,299.6,120643,1498,Diesel,15053,25,Honda WRV i-DTEC VX,First,98,5,Manual,2019
+0.065420561,Honda,8,214,67772.88888888889,1498,Diesel,23000,21,Honda BR-V i-DTEC S MT,First,98,7,Manual,2017
+0.065420561,Honda,8,299.6,-48200.11111111111,1498,Diesel,13000,26,Honda City i DTEC SV,First,98,5,Manual,2017
+0.065420561,Honda,8,299.6,174422.88888888888,1498,Diesel,48184,26,Honda City i DTec VX Option BL,First,98,5,Manual,2017
+0.065420561,Honda,9,214,6666,1498,Diesel,34820,21,Honda BRV i-DTEC V MT,First,98,7,Manual,2016
+0.065420561,Honda,9,299.6,-49567,1498,Diesel,108000,25,Honda Amaze E i-DTEC,First,98,5,Manual,2016
+0.065420561,Honda,9,299.6,98457,1498,Diesel,61000,26,Honda City i DTec VX,First,98,5,Manual,2016
+0.065485362,Maruti,10,259.6,128794.27272727274,1298,Petrol,36502,17,Maruti Swift Dzire VXi,First,85,5,Manual,2015
+0.06557377,Maruti,14,317.2,121067.33333333333,1586,Petrol,54000,15,Maruti SX4 Zxi BSIII,First,104,5,Manual,2011
+0.065761258,Chevrolet,16,279.8,-98986.23529411765,1399,Petrol,45463,14,Chevrolet Aveo 1.4 LS,First,92,5,Manual,2009
+0.06588824,Chevrolet,15,239.8,58279.5,1199,Petrol,80000,18,Chevrolet Beat LS,Second,79,5,Manual,2010
+0.06588824,Chevrolet,15,239.8,152318.5,1199,Petrol,75422,18,Chevrolet Beat LT,Second,79,5,Manual,2010
+0.066088117,Nissan,12,299.6,-101592.61538461538,1498,Petrol,66000,17,Nissan Sunny 2011-2014 XL AT Special Edition,First,99,5,Automatic,2013
+0.066132265,Maruti,13,199.6,52069.28571428571,998,Petrol,39100,16,Maruti A-Star AT Vxi Aktiv,First,66,5,Automatic,2012
+0.066132265,Maruti,14,199.6,-41157,998,Petrol,46000,16,Maruti A-Star AT VXI,First,66,5,Automatic,2011
+0.066132265,Maruti,16,199.6,-89745.64705882352,998,Petrol,87000,19,Maruti A-Star Vxi,Second,66,5,Manual,2009
+0.066132265,Maruti,16,199.6,-79012.64705882352,998,Petrol,60000,19,Maruti A-Star Zxi,Third,66,5,Manual,2009
+0.066278223,Maruti,10,196.1428571,181608.72727272726,1373,Petrol,15000,17,Maruti Ertiga ZXI,First,91,7,Manual,2015
+0.066278223,Maruti,11,274.6,-86103.66666666667,1373,Petrol,72000,20,Maruti Ciaz ZXi,First,91,5,Manual,2014
+0.066278223,Maruti,8,274.6,-16523.88888888889,1373,Petrol,5000,20,Maruti Ciaz 1.4 Zeta,First,91,5,Manual,2017
+0.066278223,Maruti,9,274.6,-49154,1373,Petrol,42925,20,Maruti Ciaz VXi Plus,First,91,5,Manual,2016
+0.066278223,Maruti,9,274.6,184436,1373,Petrol,31601,20,Maruti Ciaz VXi,First,91,5,Manual,2016
+0.066332916,Datsun,7,159.8,-30923,799,Petrol,46000,22,Datsun redi-GO T Option,First,53,5,Manual,2018
+0.066332916,Renault,8,159.8,-1262.1111111111095,799,Petrol,30000,25,Renault KWID RXL,First,53,5,Manual,2017
+0.067134269,Maruti,10,199.6,31775.90909090909,998,Petrol,41836,20,Maruti Wagon R Stingray LXI,First,67,5,Manual,2015
+0.067134269,Maruti,11,199.6,104278.33333333333,998,Petrol,54000,20,Maruti Wagon R VXI BS IV,First,67,5,Manual,2014
+0.067134269,Maruti,11,199.6,170683.33333333334,998,Petrol,63000,24,Maruti Alto K10 VXI,Second,67,5,Manual,2014
+0.067134269,Maruti,14,199.6,-24680.333333333332,998,Petrol,51599,19,Maruti Zen Estilo LXI BS IV,First,67,5,Manual,2011
+0.067134269,Maruti,14,199.6,26499.666666666668,998,Petrol,50215,18,Maruti Wagon R VXI BSIII,First,67,5,Manual,2011
+0.067134269,Maruti,15,199.6,-64184.5,998,Petrol,73575,18,Maruti Wagon R LXI BS IV,First,67,5,Manual,2010
+0.067134269,Maruti,15,199.6,-43737.5,998,Petrol,15669,20,Maruti Alto K10 2010-2014 VXI,First,67,5,Manual,2010
+0.067134269,Maruti,15,199.6,147451.5,998,Petrol,36000,22,Maruti Wagon R VXI,Second,67,5,Manual,2010
+0.067134269,Maruti,16,199.6,118774.17647058824,998,Petrol,55000,18,Maruti Wagon R LXI,Second,67,5,Manual,2009
+0.067134269,Maruti,17,199.6,39683.22222222222,998,Petrol,70000,18,Maruti Zen Estilo LXI BSIII,First,67,5,Manual,2008
+0.067134269,Maruti,19,199.6,78276,998,Petrol,96000,18,Maruti Zen Estilo VXI BSIII,Second,67,5,Manual,2006
+0.067134269,Maruti,22,199.6,176801.04347826086,998,Petrol,50000,18,Maruti Wagon R LX,Second,67,5,Manual,2003
+0.067134269,Maruti,7,199.6,-107552,998,Petrol,33140,23,Maruti Celerio VXI,First,67,5,Manual,2018
+0.067134269,Maruti,8,199.6,15450.444444444445,998,Petrol,42954,24,Maruti Alto K10 LXI,First,67,5,Manual,2017
+0.067134269,Maruti,9,199.6,-108548,998,Petrol,24192,23,Maruti Celerio VXI AT,First,67,5,Automatic,2016
+0.067462139,Land,10,435.8,187552.63636363635,2179,Diesel,61062,12,Land Rover Freelander 2 S Business Edition,First,147,5,Automatic,2015
+0.067462139,Land,7,435.8,157246,2179,Diesel,23342,12,Land Rover Discovery Sport TD4 S,First,147,5,Automatic,2018
+0.067567568,Hyundai,10,162.8,16816,814,Petrol,36933,21,Hyundai EON D Lite Plus,First,55,5,Manual,2015
+0.067567568,Hyundai,12,162.8,-85254.23076923077,814,Petrol,69000,21,Hyundai EON Magna Plus,First,55,5,Manual,2013
+0.067567568,Hyundai,12,162.8,68249.76923076923,814,Petrol,65000,21,Hyundai EON Era Plus,First,55,5,Manual,2013
+0.067567568,Hyundai,14,162.8,-111214.33333333334,814,Petrol,24000,21,Hyundai EON Era,First,55,5,Manual,2011
+0.067567568,Hyundai,7,162.8,43660,814,Petrol,54000,21,Hyundai EON D Lite Plus Option,First,55,5,Manual,2018
+0.067567568,Hyundai,8,162.8,33180.11111111111,814,Petrol,4000,21,Hyundai EON Sportz,First,55,5,Manual,2017
+0.067669173,Hyundai,10,239.4,-110405.36363636363,1197,Petrol,48000,18,Hyundai i20 Sportz 1.2,First,81,5,Manual,2015
+0.067669173,Hyundai,10,239.4,-71331.36363636363,1197,Petrol,25000,19,Hyundai Xcent 1.2 Kappa S Option,First,81,5,Manual,2015
+0.067669173,Hyundai,10,239.4,-8649.363636363632,1197,Petrol,25043,18,Hyundai Grand i10 1.2 Kappa Magna,First,81,5,Manual,2015
+0.067669173,Hyundai,10,239.4,114833.63636363637,1197,Petrol,35000,18,Hyundai i20 Magna 1.2,First,81,5,Manual,2015
+0.067669173,Hyundai,10,239.4,119548.63636363637,1197,Petrol,48000,18,Hyundai Elite i20 Asta Option,First,81,5,Manual,2015
+0.067669173,Hyundai,10,239.4,119725.63636363637,1197,Petrol,33000,18,Hyundai i20 Sportz Option 1.2,First,81,5,Manual,2015
+0.067669173,Hyundai,12,239.4,108566.76923076923,1197,Petrol,42500,18,Hyundai Grand i10 1.2 Kappa Sportz,First,81,5,Manual,2013
+0.067669173,Hyundai,6,239.4,27105.428571428572,1197,Petrol,34649,18,Hyundai Grand i10 1.2 Kappa Sportz AT,First,81,5,Automatic,2019
+0.067669173,Hyundai,7,239.4,-30608,1197,Petrol,16053,18,Hyundai i20 1.2 Magna Executive,First,81,5,Manual,2018
+0.067669173,Hyundai,7,239.4,20674,1197,Petrol,23955,18,Hyundai Elite i20 Magna Plus,First,81,5,Manual,2018
+0.067669173,Hyundai,7,239.4,41351,1197,Petrol,8321,18,Hyundai Elite i20 Petrol Sportz,First,81,5,Manual,2018
+0.067669173,Hyundai,8,239.4,135943,1197,Petrol,25348,18,Hyundai Grand i10 1.2 Kappa Sportz Option,First,81,5,Manual,2017
+0.067669173,Hyundai,8,239.4,150967,1197,Petrol,69627,18,Hyundai i20 Asta 1.2,First,81,5,Manual,2017
+0.067669173,Hyundai,8,239.4,161344,1197,Petrol,5044,20,Hyundai Xcent 1.2 VTVT E,First,81,5,Manual,2017
+0.067669173,Hyundai,9,239.4,-91359,1197,Petrol,42000,18,Hyundai i20 1.2 Spotz,First,81,5,Manual,2016
+0.067669173,Hyundai,9,239.4,-56621,1197,Petrol,31000,18,Hyundai i20 Asta Option 1.2,First,81,5,Manual,2016
+0.067669173,Hyundai,9,239.4,-7382,1197,Petrol,26642,18,Hyundai Elite i20 Petrol Asta,First,81,5,Manual,2016
+0.067669173,Hyundai,9,239.4,-753,1197,Petrol,9201,17,Hyundai i20 Active 1.2 S,First,81,5,Manual,2016
+0.067669173,Maruti,11,239.4,48284,1197,Petrol,85000,20,Maruti Swift VXI BSIV,First,81,5,Manual,2014
+0.067669173,Maruti,13,239.4,48661.71428571428,1197,Petrol,46972,22,Maruti Swift VVT ZXI,First,81,5,Manual,2012
+0.067669173,Maruti,15,239.4,-93772.5,1197,Petrol,40000,22,Maruti Dzire VXI,First,81,5,Manual,2010
+0.067669173,Maruti,6,239.4,20816.428571428572,1197,Petrol,15409,22,Maruti Swift AMT ZXI,First,81,5,Automatic,2019
+0.067669173,Maruti,7,239.4,-105265,1197,Petrol,12500,22,Maruti Dzire AMT ZXI Plus,First,81,5,Automatic,2018
+0.067669173,Maruti,7,239.4,119246,1197,Petrol,9000,21,Maruti Wagon R VXI 1.2,First,81,5,Manual,2018
+0.067669173,Maruti,8,239.4,-70955,1197,Petrol,25384,20,Maruti Ignis 1.2 Delta,First,81,5,Manual,2017
+0.067669173,Maruti,8,239.4,-21477,1197,Petrol,20000,20,Maruti Ignis 1.2 AMT Delta,First,81,5,Automatic,2017
+0.067669173,Maruti,8,239.4,72090,1197,Petrol,62889,20,Maruti Swift LXI Option,First,81,5,Manual,2017
+0.067669173,Maruti,8,239.4,154625,1197,Petrol,10500,20,Maruti Ignis 1.2 Alpha,First,81,5,Manual,2017
+0.067734887,Maruti,10,196.1428571,-60754.454545454544,1373,Petrol,35000,16,Maruti Ertiga VXI,First,93,7,Manual,2015
+0.06779661,Maruti,17,259.6,-48242.11111111111,1298,Petrol,81814,16,Maruti Swift VXI BSIII,First,88,5,Manual,2008
+0.068136273,Hyundai,10,199.6,-80394.18181818182,998,Petrol,58469,20,Hyundai EON 1.0 Era Plus,First,68,5,Manual,2015
+0.068136273,Hyundai,9,199.6,-44384,998,Petrol,18592,20,Hyundai EON 1.0 Kappa Magna Plus,First,68,5,Manual,2016
+0.068390325,Chevrolet,10,239.8,-81617.45454545454,1199,Petrol,47572,18,Chevrolet Sail Hatchback 1.2,First,82,5,Manual,2015
+0.068504595,Hyundai,11,239.4,-48109.66666666667,1197,Petrol,29000,18,Hyundai i20 Magna,First,82,5,Manual,2014
+0.068504595,Hyundai,12,239.4,182614.6923076923,1197,Petrol,46000,18,Hyundai i20 Magna Optional 1.2,Second,82,5,Manual,2013
+0.068758344,Skoda,10,299.6,-16980.363636363632,1498,Diesel,55429,21,Skoda Rapid 1.5 TDI AT Ambition,Second,103,5,Automatic,2015
+0.068758344,Skoda,10,299.6,160032.63636363635,1498,Diesel,82799,21,Skoda Rapid 1.5 TDI Ambition,First,103,5,Manual,2015
+0.068758344,Skoda,11,299.6,41075.333333333336,1498,Diesel,97513,21,Skoda Rapid 1.5 TDI Elegance,First,103,5,Manual,2014
+0.068758344,Volkswagen,10,299.6,149242.63636363635,1498,Diesel,37000,21,Volkswagen Vento 1.5 TDI Highline AT,First,103,5,Automatic,2015
+0.068758344,Volkswagen,11,299.6,155675.33333333334,1498,Diesel,75000,21,Volkswagen Vento 1.5 TDI Comfortline AT,First,103,5,Automatic,2014
+0.069340017,Maruti,7,239.4,145571,1197,Petrol,18006,21,Maruti Baleno Delta 1.2,First,83,5,Manual,2018
+0.069340017,Maruti,8,239.4,-55130.77777777778,1197,Petrol,21000,20,Maruti Swift Dzire LXI,First,83,5,Manual,2017
+0.069340017,Maruti,8,239.4,-44466.77777777778,1197,Petrol,8044,20,Maruti Swift Dzire VXI Optional,First,83,5,Manual,2017
+0.069340017,Maruti,8,239.4,61942.22222222222,1197,Petrol,27610,21,Maruti Baleno Alpha,First,83,5,Manual,2017
+0.069340017,Maruti,8,239.4,90558.22222222222,1197,Petrol,32352,21,Maruti Baleno Delta,First,83,5,Manual,2017
+0.069340017,Maruti,8,239.4,102266.22222222222,1197,Petrol,18725,21,Maruti Baleno Zeta 1.2,First,83,5,Manual,2017
+0.069340017,Maruti,8,239.4,132989.22222222222,1197,Petrol,11282,21,Maruti Baleno Sigma 1.2,First,83,5,Manual,2017
+0.069340017,Maruti,8,239.4,174939.22222222222,1197,Petrol,21701,21,Maruti Baleno Delta CVT,First,83,5,Automatic,2017
+0.069340017,Maruti,9,239.4,107514,1197,Petrol,20185,21,Maruti Baleno Alpha 1.2,First,83,5,Manual,2016
+0.069432684,Toyota,16,472.4,165915.0588235294,2362,Petrol,90000,13,Toyota Camry MT with Moonroof,First,164,5,Manual,2009
+0.070050036,Chevrolet,12,199.8571429,41027.46153846154,1399,Petrol,39000,13,Chevrolet Enjoy Petrol LTZ 7 Seater,First,98,7,Manual,2013
+0.070050036,Chevrolet,9,174.875,51876,1399,Petrol,67000,13,Chevrolet Enjoy 1.4 LTZ 8,First,98,8,Manual,2016
+0.070121951,Audi,10,393.6,108375.45454545454,1968,Diesel,95000,17,Audi Q3 30 TDI S Edition,First,138,5,Manual,2015
+0.070121951,Skoda,12,393.6,69092.38461538462,1968,Diesel,78500,20,Skoda Laura Ambition 2.0 TDI CR AT,First,138,5,Automatic,2013
+0.070121951,Skoda,12,393.6,89143.38461538462,1968,Diesel,90000,17,Skoda Superb Elegance 2.0 TDI CR AT,First,138,5,Automatic,2013
+0.070121951,Skoda,13,393.6,12076.142857142855,1968,Diesel,75000,20,Skoda Laura Ambiente 2.0 TDI CR AT,First,138,5,Automatic,2012
+0.070121951,Volkswagen,12,393.6,124620.38461538462,1968,Diesel,54000,19,Volkswagen Jetta 2013-2015 2.0L TDI Highline,First,138,5,Manual,2013
+0.070200573,Hyundai,11,279.2,41728.66666666667,1396,Petrol,108000,15,Hyundai i20 2015-2017 Sportz AT 1.4,First,98,5,Automatic,2014
+0.070200573,Hyundai,13,279.2,-94474,1396,Petrol,76551,15,Hyundai i20 Sportz AT 1.4,First,98,5,Automatic,2012
+0.070365903,Toyota,9,497.4,-40329,2487,Petrol,16000,19,Toyota Camry Hybrid 2.5,First,175,5,Automatic,2016
+0.070512821,Maruti,10,249.6,23423,1248,Diesel,24000,26,Maruti Ciaz VDi,First,88,5,Manual,2015
+0.070512821,Maruti,10,249.6,99848,1248,Diesel,92000,26,Maruti Ciaz VDi Plus,First,88,5,Manual,2015
+0.070512821,Maruti,10,249.6,116806,1248,Diesel,65636,21,Maruti SX4 ZDI,First,88,5,Manual,2015
+0.070512821,Maruti,12,178.2857143,132926.23076923075,1248,Diesel,42200,20,Maruti Ertiga VDI,First,88,7,Manual,2013
+0.070512821,Maruti,12,249.6,41276.230769230766,1248,Diesel,62909,21,Maruti SX4 VDI,First,88,5,Manual,2013
+0.070512821,Maruti,7,249.6,-43451,1248,Diesel,57804,24,Maruti Vitara Brezza ZDi AMT,First,88,5,Automatic,2018
+0.070512821,Maruti,7,249.6,78774,1248,Diesel,3800,24,Maruti Vitara Brezza ZDi Plus AMT,First,88,5,Automatic,2018
+0.070512821,Maruti,8,178.2857143,67429.77777777778,1248,Diesel,27778,24,Maruti Ertiga SHVS VDI,First,88,7,Manual,2017
+0.070512821,Maruti,8,249.6,-92442.22222222222,1248,Diesel,45158,28,Maruti Ciaz RS ZDi Plus SHVS,Second,88,5,Manual,2017
+0.070512821,Maruti,8,249.6,-38259.22222222222,1248,Diesel,44263,24,Maruti Vitara Brezza VDi Option,First,88,5,Manual,2017
+0.070512821,Maruti,8,249.6,-6649.222222222219,1248,Diesel,17660,24,Maruti Vitara Brezza ZDi Plus Dual Tone,First,88,5,Manual,2017
+0.070512821,Maruti,8,249.6,31429.77777777778,1248,Diesel,41200,28,Maruti Ciaz 1.3 Alpha,First,88,5,Manual,2017
+0.070512821,Maruti,8,249.6,47437.77777777778,1248,Diesel,48045,28,Maruti Ciaz ZDi Plus SHVS,First,88,5,Manual,2017
+0.070512821,Maruti,8,249.6,182154.77777777778,1248,Diesel,29500,23,Maruti SX4 S Cross DDiS 200 Zeta,First,88,5,Manual,2017
+0.070512821,Maruti,9,249.6,-58319,1248,Diesel,70687,24,Maruti Vitara Brezza ZDi,First,88,5,Manual,2016
+0.070512821,Maruti,9,249.6,47715,1248,Diesel,26300,28,Maruti Ciaz VDi Option SHVS,First,88,5,Manual,2016
+0.070512821,Maruti,9,249.6,56915,1248,Diesel,46000,24,Maruti Vitara Brezza LDi,First,88,5,Manual,2016
+0.070512821,Tata,11,249.6,87353.33333333333,1248,Diesel,125000,21,Tata Manza Club Class Quadrajet90 LS,First,88,5,Manual,2014
+0.07064998,Mitsubishi,12,353.8571429,18213.53846153846,2477,Diesel,70655,13,Mitsubishi Pajero Sport 4X4,First,175,7,Manual,2013
+0.07064998,Mitsubishi,7,353.8571429,120831,2477,Diesel,41502,13,Mitsubishi Pajero Sport 4X2 AT,First,175,7,Automatic,2018
+0.07101086,Maruti,10,239.4,-106144.72727272726,1197,Petrol,10500,18,Maruti Ritz ZXi,Second,85,5,Manual,2015
+0.07101086,Maruti,10,239.4,112435.27272727274,1197,Petrol,51000,19,Maruti Swift Dzire VXi,First,85,5,Manual,2015
+0.07101086,Maruti,11,239.4,-115484.66666666667,1197,Petrol,56049,18,Maruti Swift VXI,First,85,5,Manual,2014
+0.07101086,Maruti,13,239.4,79858.42857142858,1197,Petrol,79000,18,Maruti Ritz LXi,Second,85,5,Manual,2012
+0.07101086,Maruti,14,239.4,79284.66666666666,1197,Petrol,72329,17,Maruti Swift Dzire 1.2 Vxi BSIV,First,85,5,Manual,2011
+0.07101086,Maruti,15,239.4,-115359.5,1197,Petrol,122000,17,Maruti Swift Dzire 1.2 Lxi BSIV,First,85,5,Manual,2010
+0.071138211,Audi,13,393.6,145432,1968,Diesel,67000,15,Audi A4 New 2.0 TDI Multitronic,Second,140,5,Automatic,2012
+0.071371291,Toyota,11,498.8,167691.33333333334,2494,Petrol,61000,12,Toyota Camry 2.5 G,First,178,5,Automatic,2014
+0.071714744,Nissan,11,499.2,12708.666666666664,2496,Petrol,23000,11,Nissan Teana XL,First,179,5,Automatic,2014
+0.071786311,Honda,10,239.6,-73388.81818181818,1198,Petrol,41850,18,Honda Amaze E i-Vtech,First,86,5,Manual,2015
+0.071786311,Honda,10,239.6,-67686.81818181818,1198,Petrol,62659,19,Honda Brio VX,First,86,5,Manual,2015
+0.071786311,Honda,10,239.6,60518.181818181816,1198,Petrol,11000,18,Honda Amaze SX i-VTEC,First,86,5,Manual,2015
+0.071786311,Honda,11,239.6,-106068.33333333333,1198,Petrol,39000,15,Honda Amaze S AT i-Vtech,First,86,5,Automatic,2014
+0.071786311,Honda,11,239.6,43472.66666666667,1198,Petrol,57000,15,Honda Amaze VX AT i-Vtech,First,86,5,Automatic,2014
+0.071786311,Honda,11,239.6,87936.66666666667,1198,Petrol,63058,19,Honda Brio S MT,First,86,5,Manual,2014
+0.071786311,Honda,11,239.6,135430.6666666667,1198,Petrol,36665,16,Honda Brio VX AT,First,86,5,Automatic,2014
+0.071786311,Honda,12,239.6,-113018.61538461538,1198,Petrol,34000,18,Honda Amaze EX i-Vtech,First,86,5,Manual,2013
+0.071786311,Honda,12,239.6,14770.384615384617,1198,Petrol,44198,18,Honda Brio S Option MT,Second,86,5,Manual,2013
+0.071786311,Honda,12,239.6,70043.38461538462,1198,Petrol,55311,19,Honda Brio V MT,First,86,5,Manual,2013
+0.071786311,Honda,12,239.6,76990.38461538462,1198,Petrol,70200,18,Honda Amaze S i-Vtech,First,86,5,Manual,2013
+0.071786311,Honda,13,239.6,-41267.142857142855,1198,Petrol,41000,18,Honda Brio 1.2 VX MT,First,86,5,Manual,2012
+0.071786311,Honda,13,239.6,-9240.142857142855,1198,Petrol,47000,19,Honda Brio E MT,First,86,5,Manual,2012
+0.071786311,Honda,13,239.6,117120.85714285714,1198,Petrol,27000,18,Honda Brio 1.2 S MT,First,86,5,Manual,2012
+0.071906355,Ford,8,239.2,-110544.44444444444,1196,Petrol,17540,18,Ford Figo Aspire 1.2 Ti-VCT Titanium,First,86,5,Manual,2017
+0.071906355,Ford,9,239.2,-108566,1196,Petrol,26189,18,Ford Figo 1.2P Titanium MT,First,86,5,Manual,2016
+0.072096128,Volkswagen,10,299.6,3674.181818181816,1498,Diesel,119258,20,Volkswagen Vento 1.5 TDI Highline,First,108,5,Manual,2015
+0.072096128,Volkswagen,11,299.6,29105,1498,Diesel,38000,20,Volkswagen Vento 1.5 TDI Highline Plus,First,108,5,Manual,2014
+0.072096128,Volkswagen,7,299.6,-49146,1498,Diesel,4708,21,Volkswagen Ameo 1.5 TDI Comfortline,First,108,5,Manual,2018
+0.072096128,Volkswagen,7,299.6,63366,1498,Diesel,25143,22,Volkswagen Ameo 1.5 TDI Highline AT,First,108,5,Automatic,2018
+0.072096128,Volkswagen,8,299.6,29755,1498,Diesel,23389,21,Volkswagen Ameo 1.5 TDI Highline,First,108,5,Manual,2017
+0.072096128,Volkswagen,9,299.6,-107584,1498,Diesel,57669,21,Volkswagen Vento 1.5 TDI Highline Plus AT,First,108,5,Automatic,2016
+0.072262368,Honda,14,359.8,26743.666666666664,1799,Petrol,61000,13,Honda Civic 2010-2013 1.8 V AT Sunroof,Third,130,5,Automatic,2011
+0.072262368,Honda,16,359.8,161695.0588235294,1799,Petrol,70000,13,Honda Civic 2010-2013 1.8 V AT,Third,130,5,Automatic,2009
+0.072916667,Fiat,16,249.6,145802.9411764706,1248,Diesel,200000,20,Fiat Linea Emotion (Diesel),First,91,5,Manual,2009
+0.072916667,Fiat,6,249.6,74250,1248,Diesel,1000,20,Fiat Avventura Urban Cross 1.3 Multijet Emotion,First,91,5,Manual,2019
+0.072916667,Fiat,9,249.6,-82736,1248,Diesel,32835,20,Fiat Punto EVO 1.3 Emotion,First,91,5,Manual,2016
+0.073382255,Ford,12,299.8,16161.538461538461,1499,Petrol,41000,15,Ford EcoSport 1.5 Ti VCT AT Titanium,First,110,5,Automatic,2013
+0.073382255,Ford,7,299.8,124665,1499,Petrol,12899,15,Ford EcoSport 1.5 Ti VCT MT Titanium,First,110,5,Manual,2018
+0.073394495,Honda,10,239.8,-96563,1199,Petrol,27525,18,Honda Jazz 1.2 V i VTEC,First,88,5,Manual,2015
+0.073394495,Honda,10,239.8,170920,1199,Petrol,44550,19,Honda Jazz 1.2 V CVT i VTEC,First,88,5,Automatic,2015
+0.073394495,Honda,6,239.8,-31575.571428571428,1199,Petrol,11574,0,Honda Jazz 2020 Petrol,First,88,5,Manual,2019
+0.073394495,Honda,6,239.8,102257.42857142858,1199,Petrol,1015,19,Honda Jazz VX CVT,First,88,5,Automatic,2019
+0.073394495,Honda,8,239.8,-12280.222222222219,1199,Petrol,145000,18,Honda Amaze VX CVT i-VTEC,First,88,5,Automatic,2017
+0.073394495,Honda,9,239.8,57154,1199,Petrol,9900,18,Honda Jazz 1.2 VX i VTEC,First,88,5,Manual,2016
+0.073684211,Renault,11,399,110998,1995,Diesel,92448,17,Renault Koleos 4X2 MT,First,147,5,Manual,2014
+0.073763621,Tata,8,238.6,80592.77777777778,1193,Petrol,59000,17,Tata Zest Revotron 1.2T XE,First,88,5,Manual,2017
+0.073832245,Chevrolet,14,284.4285714,146580,1991,Diesel,99120,11,Chevrolet Captiva LT,First,147,7,Manual,2011
+0.073832245,Chevrolet,15,398.2,-57160.5,1991,Diesel,76000,18,Chevrolet Cruze LTZ,Third,147,5,Manual,2010
+0.073921971,Nissan,11,292.2,184714,1461,Diesel,75000,19,Nissan Terrano XV D Pre,First,108,5,Manual,2014
+0.073921971,Renault,10,182.625,-31074.818181818184,1461,Diesel,142000,19,Renault Lodgy 110PS RxL,First,108,8,Manual,2015
+0.073921971,Renault,11,292.2,-16950,1461,Diesel,59000,19,Renault Duster Adventure Edition,First,108,5,Manual,2014
+0.073921971,Renault,11,292.2,56791,1461,Diesel,26500,19,Renault Duster 110PS Diesel RxL,First,108,5,Manual,2014
+0.073921971,Renault,13,292.2,140356.2857142857,1461,Diesel,93000,19,Renault Duster 110PS Diesel RxZ,Second,108,5,Manual,2012
+0.073921971,Renault,7,292.2,129060,1461,Diesel,22000,20,Renault Captur 1.5 Diesel RXL,First,108,5,Manual,2018
+0.073921971,Renault,9,292.2,79634,1461,Diesel,56839,19,Renault Duster 110PS Diesel RxZ AMT,First,108,5,Automatic,2016
+0.074537269,Hyundai,7,399.8,54800,1999,Petrol,21127,14,Hyundai Elantra 2.0 SX Option AT,First,149,5,Automatic,2018
+0.074695122,Audi,12,393.6,41130.69230769231,1968,Diesel,46000,16,Audi A4 2.0 TDI,Second,147,5,Automatic,2013
+0.074695122,Audi,7,393.6,128820,1968,Diesel,53190,18,Audi Q3 30 TDI Premium FWD,First,147,5,Automatic,2018
+0.07499163,Mercedes-Benz,17,597.4,129975.44444444444,2987,Diesel,67000,8,Mercedes-Benz M-Class ML 320 CDI,First,224,5,Automatic,2008
+0.075191164,Honda,13,470.8,-63141.142857142855,2354,Petrol,79038,12,Honda Accord 2.4 M/T,First,177,5,Manual,2012
+0.075191164,Honda,16,470.8,-47761.23529411765,2354,Petrol,80000,11,Honda Accord 2.4 AT,Second,177,5,Automatic,2009
+0.075191164,Honda,16,470.8,53172.76470588235,2354,Petrol,120000,11,Honda Accord 2.4 A/T,First,177,5,Automatic,2009
+0.07523511,Mercedes-Benz,10,319,-54228.90909090909,1595,Petrol,25700,11,Mercedes-Benz B Class B180 Sports,First,120,5,Automatic,2015
+0.07523511,Mercedes-Benz,12,319,130127.76923076923,1595,Petrol,35000,15,Mercedes-Benz A Class A180 Sport,Second,120,5,Automatic,2013
+0.07523511,Mercedes-Benz,13,319,-110649.57142857142,1595,Petrol,26000,14,Mercedes-Benz B Class B180 Sport,Second,120,5,Automatic,2012
+0.075534759,Mini,8,374,107592.55555555556,1496,Diesel,26002,20,Mini Cooper 3 DOOR D,First,113,4,Automatic,2017
+0.076052797,Hyundai,10,318.2,95870,1591,Petrol,28700,15,Hyundai Creta 1.6 VTVT Base,Second,121,5,Manual,2015
+0.076052797,Hyundai,11,318.2,36822.333333333336,1591,Petrol,70428,17,Hyundai Verna VTVT 1.6 SX,First,121,5,Manual,2014
+0.076052797,Hyundai,11,318.2,105955.33333333334,1591,Petrol,21000,17,Hyundai Verna 1.6 SX VTVT,First,121,5,Manual,2014
+0.076052797,Hyundai,11,318.2,159262.33333333334,1591,Petrol,35000,17,Hyundai Verna 1.6 SX VTVT (O) AT,First,121,5,Automatic,2014
+0.076052797,Hyundai,12,318.2,-51119.30769230769,1591,Petrol,58000,17,Hyundai Verna 1.6 EX VTVT,First,121,5,Manual,2013
+0.076052797,Hyundai,12,318.2,40069.69230769231,1591,Petrol,55000,17,Hyundai Verna 1.6 VTVT EX AT,First,121,5,Automatic,2013
+0.076052797,Hyundai,12,318.2,182730.6923076923,1591,Petrol,42203,17,Hyundai Verna 1.6 SX VTVT (O),First,121,5,Manual,2013
+0.076052797,Hyundai,14,318.2,166372.6666666667,1591,Petrol,58000,17,Hyundai Verna 1.6 VTVT,First,121,5,Manual,2011
+0.076052797,Hyundai,7,318.2,55750,1591,Petrol,32746,13,Hyundai Creta 1.6 SX Plus Petrol Automatic,First,121,5,Automatic,2018
+0.076052797,Hyundai,7,318.2,138259,1591,Petrol,36471,14,Hyundai Creta 1.6 SX Automatic,First,121,5,Automatic,2018
+0.076052797,Hyundai,7,318.2,146264,1591,Petrol,18980,17,Hyundai Verna VTVT 1.6 AT SX Option,First,121,5,Automatic,2018
+0.076052797,Hyundai,9,318.2,-81455,1591,Petrol,27529,17,Hyundai Verna 1.6 VTVT S,Second,121,5,Manual,2016
+0.076052797,Hyundai,9,318.2,-47107,1591,Petrol,13000,15,Hyundai Creta 1.6 SX Plus Dual Tone Petrol,First,121,5,Manual,2016
+0.076052797,Hyundai,9,318.2,145354,1591,Petrol,24000,15,Hyundai Creta 1.6 VTVT S,First,121,5,Manual,2016
+0.076751947,Toyota,10,359.6,-19131.545454545456,1798,Petrol,42000,14,Toyota Corolla Altis VL AT,First,138,5,Automatic,2015
+0.076751947,Toyota,13,359.6,169745.14285714284,1798,Petrol,77801,14,Toyota Corolla Altis 1.8 G,First,138,5,Manual,2012
+0.076751947,Toyota,16,359.6,-112208.35294117648,1798,Petrol,64000,14,Toyota Corolla Altis GL,Second,138,5,Manual,2009
+0.076751947,Toyota,17,359.6,117916.66666666667,1798,Petrol,89000,14,Toyota Corolla Altis G,Second,138,5,Manual,2008
+0.07748831,Honda,13,299.4,34752.71428571429,1497,Petrol,61180,16,Honda City 1.5 V MT Sunroof,Second,116,5,Manual,2012
+0.07748831,Honda,13,299.4,38311.71428571429,1497,Petrol,69297,16,Honda City V MT,First,116,5,Manual,2012
+0.077928138,Mercedes-Benz,11,428.6,119967.66666666666,2143,Diesel,55000,11,Mercedes-Benz New C-Class C 220 CDI Celebration Edition,First,167,5,Automatic,2014
+0.077928138,Mercedes-Benz,7,428.6,126526,2143,Diesel,26343,19,Mercedes-Benz New C-Class C 220d Avantgarde Edition C,First,167,5,Automatic,2018
+0.077928138,Mercedes-Benz,9,428.6,-96656,2143,Diesel,16000,19,Mercedes-Benz New C-Class C 220 CDI Style,First,167,5,Automatic,2016
+0.078156313,Honda,10,213.8571429,74566.36363636363,1497,Petrol,69689,17,Honda Mobilio V i VTEC,First,117,7,Manual,2015
+0.078156313,Honda,10,299.4,182653.36363636365,1497,Petrol,60595,17,Honda City i VTEC VX,First,117,5,Manual,2015
+0.078156313,Honda,7,299.4,-73580,1497,Petrol,27041,18,Honda City i VTEC CVT VX,First,117,5,Automatic,2018
+0.078156313,Honda,7,299.4,165026,1497,Petrol,31542,17,Honda City i-VTEC VX,First,117,5,Manual,2018
+0.078156313,Honda,8,213.8571429,-91843,1497,Petrol,14052,16,Honda BRV i-VTEC V CVT,First,117,7,Automatic,2017
+0.078156313,Honda,8,213.8571429,195210,1497,Petrol,14519,15,Honda BR-V i-VTEC VX MT,First,117,7,Manual,2017
+0.078156313,Honda,8,299.4,88381,1497,Petrol,11934,18,Honda City i-VTEC CVT ZX,First,117,5,Automatic,2017
+0.078156313,Honda,8,299.4,150484,1497,Petrol,19678,17,Honda City i VTEC V,First,117,5,Manual,2017
+0.078156313,Honda,9,299.4,137709,1497,Petrol,44147,17,Honda City i VTEC VX Option,First,117,5,Manual,2016
+0.079646018,Hyundai,10,316.4,-43717.454545454544,1582,Diesel,85000,17,Hyundai Creta 1.6 SX Automatic Diesel,First,126,5,Automatic,2015
+0.079646018,Hyundai,10,316.4,6725.545454545456,1582,Diesel,29000,19,Hyundai Creta 1.6 CRDi SX,First,126,5,Manual,2015
+0.079646018,Hyundai,11,316.4,-82545,1582,Diesel,80000,22,Hyundai Verna 1.6 SX,First,126,5,Manual,2014
+0.079646018,Hyundai,11,316.4,54594,1582,Diesel,76969,22,Hyundai Verna 1.6 SX CRDi (O),First,126,5,Manual,2014
+0.079646018,Hyundai,12,316.4,8986.307692307688,1582,Diesel,66000,22,Hyundai Verna CRDi 1.6 AT SX Plus,Second,126,5,Automatic,2013
+0.079646018,Hyundai,12,316.4,65542.30769230769,1582,Diesel,37489,22,Hyundai Elantra CRDi SX,First,126,5,Manual,2013
+0.079646018,Hyundai,12,316.4,174405.3076923077,1582,Diesel,37000,22,Hyundai Verna 1.6 CRDi EX AT,First,126,5,Automatic,2013
+0.079646018,Hyundai,12,316.4,185773.3076923077,1582,Diesel,95000,22,Hyundai Elantra 1.6 SX,First,126,5,Manual,2013
+0.079646018,Hyundai,13,316.4,-67657,1582,Diesel,69010,22,Hyundai Verna 1.6 CRDI,First,126,5,Manual,2012
+0.079646018,Hyundai,7,316.4,-103689,1582,Diesel,15000,20,Hyundai Creta 1.6 SX Diesel,First,126,5,Manual,2018
+0.079646018,Hyundai,8,316.4,37237,1582,Diesel,28000,22,Hyundai Verna CRDi 1.6 SX Option,First,126,5,Manual,2017
+0.079646018,Hyundai,9,316.4,-109161,1582,Diesel,40571,17,Hyundai Creta 1.6 CRDi AT SX Plus,First,126,5,Automatic,2016
+0.079646018,Hyundai,9,316.4,22281,1582,Diesel,62000,19,Hyundai Creta 1.6 SX Plus Diesel,First,126,5,Manual,2016
+0.079646018,Hyundai,9,316.4,55709,1582,Diesel,76681,22,Hyundai Elantra CRDi SX AT,First,126,5,Automatic,2016
+0.079646018,Hyundai,9,316.4,111869,1582,Diesel,41810,19,Hyundai Creta 1.6 CRDi SX Option,First,126,5,Manual,2016
+0.080521216,Land,13,427.5714286,189385.2857142857,2993,Diesel,147202,11,Land Rover Discovery 4 TDV6 Auto Diesel,First,241,7,Automatic,2012
+0.080828323,Ford,8,299.4,76487.44444444444,1497,Petrol,39015,17,Ford EcoSport 1.5 Petrol Ambiente,First,121,5,Manual,2017
+0.081226828,Audi,10,423.8571429,210637.0909090909,2967,Diesel,53093,12,Audi Q7 3.0 TDI Quattro Premium Plus,Second,241,7,Automatic,2015
+0.081226828,Audi,14,593.4,-80720.33333333334,2967,Diesel,45000,14,Audi A4 3.0 TDI Quattro Premium,First,241,5,Automatic,2011
+0.081226828,Audi,8,593.4,-72472.22222222222,2967,Diesel,18000,13,Audi Q5 3.0 TDI Quattro Technology,First,241,5,Automatic,2017
+0.081581582,Chevrolet,8,399.6,113382.11111111111,1998,Diesel,31056,14,Chevrolet Cruze LTZ AT,First,163,5,Automatic,2017
+0.081803005,Hyundai,12,359.4,-9200.307692307688,1797,Petrol,46000,16,Hyundai Elantra SX,First,147,5,Manual,2013
+0.081803005,Hyundai,8,359.4,-28771.666666666664,1797,Petrol,25132,14,Hyundai Elantra SX AT,First,147,5,Automatic,2017
+0.081857668,Land,13,427.5714286,174801,2993,Diesel,89190,11,Land Rover Discovery 4 SDV6 SE,Second,245,7,Automatic,2012
+0.082912032,Audi,12,593.4,192485.07692307694,2967,Diesel,66848,11,Audi A8 L 3.0 TDI quattro,First,246,5,Automatic,2013
+0.08393387,Hyundai,13,471.8,46357.857142857145,2359,Petrol,44000,12,Hyundai Sonata Transform 2.4 GDi AT,First,198,5,Automatic,2012
+0.084857724,Audi,13,393.6,19596.571428571428,1968,Diesel,78000,12,Audi Q5 2008-2012 2.0 TDI,Second,167,5,Automatic,2012
+0.084857724,Volkswagen,13,393.6,-80983.42857142858,1968,Diesel,65000,18,Volkswagen Passat Diesel Highline 2.0 TDI,First,167,5,Automatic,2012
+0.085035152,Mercedes-Benz,10,426.7142857,195044.9090909091,2987,Diesel,69095,11,Mercedes-Benz GL-Class 350 CDI Blue Efficiency,First,254,7,Automatic,2015
+0.085035152,Mercedes-Benz,9,597.4,123699,2987,Diesel,50000,11,Mercedes-Benz GLE 350d,First,254,5,Automatic,2016
+0.085819183,Jaguar,10,435.8,-69861,2179,Diesel,34386,16,Jaguar XF 2.2 Litre Luxury,First,187,5,Automatic,2015
+0.085819183,Land,10,435.8,70001,2179,Diesel,49000,12,Land Rover Range Rover 2.2L Pure,Second,187,5,Automatic,2015
+0.085819183,Land,10,435.8,129434,2179,Diesel,30000,12,Land Rover Range Rover HSE,First,187,5,Automatic,2015
+0.086048454,Volkswagen,10,239.4,-59168.36363636363,1197,Petrol,35000,17,Volkswagen Polo GT TSI,First,103,5,Automatic,2015
+0.086048454,Volkswagen,12,239.4,-47318.92307692308,1197,Petrol,42758,16,Volkswagen Vento 1.2 TSI Highline AT,First,103,5,Automatic,2013
+0.086048454,Volkswagen,9,239.4,47490,1197,Petrol,36968,16,Volkswagen Vento 1.2 TSI Comfortline AT,First,103,5,Automatic,2016
+0.087203475,BMW,8,598.6,162223,2993,Diesel,16000,16,BMW 7 Series 730Ld DPE Signature,First,261,5,Automatic,2017
+0.087319244,Skoda,11,359.6,-12697.666666666664,1798,Petrol,45000,13,Skoda Superb Elegance 1.8 TSI AT,First,157,5,Automatic,2014
+0.087319244,Skoda,15,359.6,-48717.5,1798,Petrol,40000,13,Skoda Superb Petrol Ambition,First,157,5,Manual,2010
+0.087416481,Mercedes-Benz,12,359.2,19674.923076923078,1796,Diesel,33000,10,Mercedes-Benz E-Class 250 D W 124,First,157,5,Manual,2013
+0.088414634,Audi,10,393.6,100942.18181818182,1968,Diesel,66095,17,Audi A6 2011-2015 2.0 TDI Technology,First,174,5,Automatic,2015
+0.088414634,Audi,11,393.6,6100,1968,Diesel,114831,17,Audi A6 2011-2015 2.0 TDI Premium Plus,First,174,5,Automatic,2014
+0.088414634,Audi,11,393.6,143687,1968,Diesel,50000,15,Audi Q3 2012-2015 35 TDI Quattro Premium,First,174,5,Automatic,2014
+0.088414634,Audi,11,393.6,151029,1968,Diesel,36000,17,Audi A4 2.0 TDI Premium Sport Limited Edition,First,174,5,Automatic,2014
+0.088414634,Audi,12,393.6,-40253.38461538462,1968,Diesel,75000,15,Audi Q3 2012-2015 2.0 TDI Quattro Premium Plus,Second,174,5,Automatic,2013
+0.088414634,Audi,12,393.6,26052.615384615383,1968,Diesel,89000,14,Audi Q5 2.0 TDI,First,174,5,Automatic,2013
+0.088414634,Audi,12,393.6,50121.61538461538,1968,Diesel,87001,17,Audi A4 2.0 TDI 177 Bhp Technology Edition,First,174,5,Automatic,2013
+0.088414634,Audi,12,393.6,72645.61538461538,1968,Diesel,49000,17,Audi A6 2011-2015 2.0 TDI,First,174,5,Automatic,2013
+0.088414634,Audi,9,393.6,-52720,1968,Diesel,47634,17,Audi A6 2011-2015 35 TDI Technology,First,174,5,Automatic,2016
+0.088414634,Audi,9,393.6,54476,1968,Diesel,35000,14,Audi Q5 30 TDI quattro Premium Plus,First,174,5,Automatic,2016
+0.088414634,Audi,9,393.6,142439,1968,Diesel,55331,17,Audi A6 2011-2015 35 TDI Premium,First,174,5,Automatic,2016
+0.088414634,Skoda,8,393.6,132698.3333333333,1968,Diesel,24000,18,Skoda Superb L&K 2.0 TDI AT,First,174,5,Automatic,2017
+0.088744589,Nissan,13,1848,43368.57142857143,3696,Petrol,14850,10,Nissan 370Z AT,First,328,2,Automatic,2012
+0.090210491,Jaguar,11,598.6,191845,2993,Diesel,12000,14,Jaguar XF Diesel,First,270,5,Automatic,2014
+0.090210491,Jaguar,14,598.6,-63812,2993,Diesel,53000,14,Jaguar XF 3.0 Litre S Premium Luxury,First,270,5,Automatic,2011
+0.09122807,Hyundai,8,399,88906.22222222222,1995,Diesel,25000,16,Hyundai Tucson 2.0 e-VGT 4WD AT GLS,First,182,5,Automatic,2017
+0.093793747,Mercedes-Benz,10,428.6,59123.72727272727,2143,Diesel,38339,13,Mercedes-Benz E-Class E250 CDI Avantgrade,First,201,5,Automatic,2015
+0.093793747,Mercedes-Benz,9,428.6,26499,2143,Diesel,22000,19,Mercedes-Benz New C-Class C 250 CDI Avantgarde,First,201,5,Automatic,2016
+0.093793747,Mercedes-Benz,9,428.6,60702,2143,Diesel,21000,17,Mercedes-Benz GLE 250d,First,201,5,Automatic,2016
+0.094727018,Mercedes-Benz,11,428.6,87741.66666666667,2143,Diesel,34000,15,Mercedes-Benz M-Class ML 250 CDI,First,203,5,Automatic,2014
+0.095020325,Audi,10,393.6,-4777,1968,Diesel,59000,18,Audi A4 35 TDI Technology,First,187,5,Automatic,2015
+0.095020325,Audi,13,393.6,83336.14285714286,1968,Diesel,78979,18,Audi A6 2.0 TDI Design Edition,First,187,5,Automatic,2012
+0.095020325,Audi,14,393.6,81376.66666666666,1968,Diesel,71000,18,Audi A6 35 TDI Matrix,First,187,5,Automatic,2011
+0.095020325,Audi,9,393.6,24282,1968,Diesel,60249,18,Audi A4 35 TDI Premium Plus,First,187,5,Automatic,2016
+0.097948718,Mercedes-Benz,8,390,-32629.77777777778,1950,Petrol,15000,12,Mercedes-Benz E-Class E 220 d,First,191,5,Automatic,2017
+0.098442714,Skoda,9,359.6,121174,1798,Petrol,71000,14,Skoda Superb Style 1.8 TSI AT,First,177,5,Automatic,2016
+0.104059463,Mercedes-Benz,17,699.6,-19790.77777777778,3498,Petrol,65000,10,Mercedes-Benz S Class 2005 2013 S 350 L,Third,364,5,Automatic,2008
+0.12082777,Mercedes-Benz,7,1498,77909,2996,Petrol,18338,19,Mercedes-Benz SLC 43 AMG,First,362,2,Automatic,2018
+0.123061531,Jaguar,7,399.8,85241,1999,Petrol,14730,13,Jaguar XE Portfolio,First,246,5,Automatic,2018
+0.123123123,Ford,11,199.8,13430,999,Petrol,56000,18,Ford EcoSport 1.0 Ecoboost Titanium Plus,First,123,5,Manual,2014
+0.123123123,Ford,8,199.8,42857.666666666664,999,Petrol,15000,18,Ford Ecosport 1.0 Ecoboost Platinum Edition,First,123,5,Manual,2017
+0.123123123,Ford,9,199.8,-107368,999,Petrol,37354,18,Ford Ecosport 1.0 Ecoboost Titanium,First,123,5,Manual,2016
+0.123184777,Jaguar,8,399.4,134714.3333333333,1997,Petrol,18366,10,Jaguar XF 2.0 Petrol Portfolio,First,246,5,Automatic,2017
